@@ -1,0 +1,27 @@
+​"Create a multi-screen high-fidelity web design for a premier Full-Stack Developer Portfolio. Use a 'Sophisticated Editorial' aesthetic.
+​Design Tokens:
+• ​Background: Deep Charcoal (#0A0A0A) with a grain texture overlay.
+• ​Typography: Use a high-contrast pairing—a classic, elegant Serif for large headers (like Playfair) and a hyper-clean, wide-spaced Sans-serif for navigation and body (like Inter or Geist).
+• ​Accents: Muted Gold (#D4AF37) for micro-interactions only.
+​Key Sections to Generate:
+• ​Hero Screen: Asymmetrical layout. Large serif headline with plenty of whitespace. Include a 'Live Status' pill component in the corner.
+• ​Project Case Study: Move away from card grids. Design a full-width vertical scroll where each project feels like a magazine cover. Use large, high-quality image placeholders with glassmorphism overlays for the tech stack tags.
+• ​The 'Lab': A bento-box style grid for small experiments, using different border weights to show 'Real Thought' and process.
+• ​Navigation: A minimalist floating dock at the bottom of the screen instead of a top bar.
+​The Goal: It should feel like a mix between a high-end architecture site and a technical documentation hub. Very sleek, very intentional."
+
+​Part 2: The Gemini Pro Implementation Prompt
+​Once you have your design in Stitch/Figma, use this prompt in Gemini Pro to get the React.js (Vite) code. This prompt tells Gemini to act as the bridge between your design and the final code.
+​"I have a design for a 'Human-Centric' portfolio in Figma/Stitch. Act as a Staff Frontend Engineer. Build the foundation using React.js (Vite), TypeScript, Tailwind CSS, and Framer Motion.
+​Implementation Tasks:
+• ​Theme Setup: Initialize a tailwind.config.ts that includes the 'Editorial' design tokens (Charcoal background, Serif/Sans font pairing, and custom spacing scale).
+• ​Layout Engine: Create a MainLayout component using AnimatePresence from Framer Motion for soft, 600ms page transitions.
+• ​The 'Human' Components: >    * Build a MagneticButton component that pulls toward the user's cursor. 
+• ​Build a ProjectSection that renders projects in a vertical, high-impact list with 'Reveal on Scroll' animations.
+• ​Interaction: Ensure the navigation uses a blurred 'Glassmorphism' effect.
+​Code Quality: Ensure all components are modularized in a /components folder. Use functional components and provide the code for a 'Sleek' Hero section as the first deliverable. DO NOT use Next.js; stick to pure React."
+
+​Pro-Tip for your Workflow:
+• ​In Stitch: Use the "Thinking" agent. It takes longer but results in better typography and spacing, which is what Big Tech recruiters look for.
+• ​Exporting: Since you're using the latest Gemini models in Stitch, use the html.to.design Figma plugin to import your Stitch code if the "Copy to Figma" button isn't available for that specific model.
+• ​The "Real Thought" check: In your code prompt, tell Gemini to "Add comments explaining why certain UI decisions were made (e.g., accessibility, performance, or visual balance)." This makes your code look more professional during a technical interview.

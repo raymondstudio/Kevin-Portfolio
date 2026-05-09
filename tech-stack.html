@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ADONGO KELVIN - Tech Stack</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Noto+Serif:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container": "#20201f",
+                      "surface-bright": "#393939",
+                      "tertiary-fixed": "#e2e2e2",
+                      "surface-variant": "#353535",
+                      "surface": "#131313",
+                      "on-secondary-fixed": "#291427",
+                      "surface-dim": "#131313",
+                      "on-surface": "#e5e2e1",
+                      "secondary-fixed-dim": "#debdd6",
+                      "on-tertiary-fixed": "#1a1c1c",
+                      "on-primary-fixed-variant": "#574500",
+                      "outline": "#99907c",
+                      "on-secondary-container": "#cfafc7",
+                      "inverse-surface": "#e5e2e1",
+                      "tertiary-container": "#b2b3b3",
+                      "inverse-primary": "#735c00",
+                      "on-tertiary-container": "#434546",
+                      "primary-fixed-dim": "#e9c349",
+                      "inverse-on-surface": "#313030",
+                      "surface-tint": "#e9c349",
+                      "on-surface-variant": "#d0c5af",
+                      "error-container": "#93000a",
+                      "on-tertiary-fixed-variant": "#454747",
+                      "surface-container-lowest": "#0e0e0e",
+                      "secondary-fixed": "#fbd8f2",
+                      "surface-container-high": "#2a2a2a",
+                      "secondary-container": "#5a4156",
+                      "on-primary": "#3c2f00",
+                      "on-error-container": "#ffdad6",
+                      "on-tertiary": "#2f3131",
+                      "background": "#131313",
+                      "tertiary-fixed-dim": "#c6c6c7",
+                      "primary-fixed": "#ffe088",
+                      "on-secondary-fixed-variant": "#583f53",
+                      "surface-container-highest": "#353535",
+                      "on-secondary": "#40293c",
+                      "on-primary-container": "#554300",
+                      "tertiary": "#cecece",
+                      "outline-variant": "#4d4635",
+                      "on-background": "#e5e2e1",
+                      "primary": "#f2ca50",
+                      "secondary": "#debdd6",
+                      "primary-container": "#d4af37",
+                      "on-primary-fixed": "#241a00",
+                      "on-error": "#690005",
+                      "surface-container-low": "#1c1b1b",
+                      "error": "#ffb4ab"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "bento-gap": "16px",
+                      "unit": "8px",
+                      "margin-edge": "64px",
+                      "section-gap": "160px"
+              },
+              "fontFamily": {
+                      "h2": [
+                              "notoSerif"
+                      ],
+                      "display-xl": [
+                              "notoSerif"
+                      ],
+                      "caption": [
+                              "inter"
+                      ],
+                      "body-lg": [
+                              "inter"
+                      ],
+                      "nav-link": [
+                              "inter"
+                      ],
+                      "body-md": [
+                              "inter"
+                      ],
+                      "h1": [
+                              "notoSerif"
+                      ]
+              },
+              "fontSize": {
+                      "h2": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-xl": [
+                              "72px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "caption": [
+                              "11px",
+                              {
+                                      "lineHeight": "1.4",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "nav-link": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.15em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "15px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "h1": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen pb-[120px] pt-[80px]">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full bg-stone-950/80 backdrop-blur-xl border-b border-white/10 z-50 flex justify-between items-center px-6 py-4">
+<button class="hover:text-yellow-500 transition-colors duration-300">
+<span class="material-symbols-outlined text-stone-400">grid_view</span>
+</button>
+<h1 class="text-lg font-serif tracking-widest text-yellow-500 dark:text-yellow-500">ADONGO KELVIN</h1>
+<button class="hover:text-yellow-500 transition-colors duration-300">
+<span class="material-symbols-outlined text-stone-400">more_vert</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="px-6 md:hidden">
+<!-- Header Section -->
+<section class="py-12 border-b border-white/10 mb-8">
+<span class="font-caption text-caption text-primary uppercase block mb-4">Core Competencies</span>
+<h2 class="font-h1 text-h1 mb-6">Tech Stack</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-sm">
+                A curated selection of tools and frameworks optimized for high-performance, resilient architecture.
+            </p>
+</section>
+<!-- Tech Grid (Bento Style) -->
+<div class="grid grid-cols-1 gap-bento-gap">
+<!-- Item 1: Primary Feature -->
+<article class="bg-surface-container-high/50 backdrop-blur-3xl border border-white/10 rounded-xl p-8 relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+<div class="flex items-start justify-between mb-8">
+<span class="material-symbols-outlined text-primary text-[32px]" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<span class="font-caption text-caption text-outline">v. 1.70.0</span>
+</div>
+<h3 class="font-h2 text-h2 mb-2">Rust</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Systems programming language focused on safety, speed, and concurrency. Core infrastructure components.</p>
+</article>
+<!-- Item 2 -->
+<article class="bg-surface-container-high/50 backdrop-blur-3xl border border-white/10 rounded-xl p-8 relative overflow-hidden group">
+<div class="flex items-start justify-between mb-8">
+<span class="material-symbols-outlined text-primary text-[32px]" style="font-variation-settings: 'FILL' 1;">cloud</span>
+<span class="font-caption text-caption text-outline">v. 1.5.0</span>
+</div>
+<h3 class="font-h2 text-h2 mb-2">Terraform</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Infrastructure as Code (IaC) tool for provisioning and managing cloud resources efficiently.</p>
+</article>
+<!-- Image Asset Usage Example -->
+<div class="rounded-xl overflow-hidden border border-white/10 aspect-square relative">
+<img alt="Abstract visual representation of cloud architecture and code, rendered in a sophisticated dark theme with subtle muted gold accents. The aesthetic is high-end, editorial, and minimalist, emphasizing clean lines and deep black/charcoal backgrounds. The lighting is moody and precise." class="w-full h-full object-cover opacity-80 mix-blend-luminosity" data-alt="Abstract visual representation of cloud architecture and code, rendered in a sophisticated dark theme with subtle muted gold accents. The aesthetic is high-end, editorial, and minimalist, emphasizing clean lines and deep black/charcoal backgrounds. The lighting is moody and precise." src="https://lh3.googleusercontent.com/aida/ADBb0uhkdauUyLvz5eQdEGv5Lbc0I8U9w6nBcCIGRsCEXe4C3_stUrGjVWxbBdl-_jtjLxgZWSG0IuD1ZuhU5qPOa4_bY3C2IcxpgEKvgRnDwnBRqrU7a-p_PpxbDeTHywenT-wzO2Q60INyJsFqv7eXknKDONYhYBPw0xYmhfe0zA_Ip7Jjt_XfLZutf4z3JHlJuMtM2ql7H76TbK7S9Y3TFq6AX97mG9YbGla4uiD7mhZBuYEgAGWkFCerB_e6"/>
+<div class="absolute bottom-4 left-4 font-caption text-caption text-primary">SYS.ARCH_DIAGRAM</div>
+</div>
+<!-- Item 3 -->
+<article class="bg-surface-container-high/50 backdrop-blur-3xl border border-white/10 rounded-xl p-8 relative overflow-hidden group">
+<div class="flex items-start justify-between mb-8">
+<span class="material-symbols-outlined text-primary text-[32px]" style="font-variation-settings: 'FILL' 1;">dns</span>
+<span class="font-caption text-caption text-outline">v. 1.25.0</span>
+</div>
+<h3 class="font-h2 text-h2 mb-2">Kubernetes</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Container orchestration platform for automating deployment, scaling, and operations.</p>
+</article>
+<!-- Item 4 -->
+<article class="bg-surface-container-high/50 backdrop-blur-3xl border border-white/10 rounded-xl p-8 relative overflow-hidden group">
+<div class="flex items-start justify-between mb-8">
+<span class="material-symbols-outlined text-primary text-[32px]" style="font-variation-settings: 'FILL' 1;">storage</span>
+<span class="font-caption text-caption text-outline">v. 15.3</span>
+</div>
+<h3 class="font-h2 text-h2 mb-2">PostgreSQL</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Advanced open-source relational database underpinning critical data storage.</p>
+</article>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-md rounded-full border border-white/10 bg-stone-900/40 backdrop-blur-2xl shadow-2xl z-50 flex justify-around items-center py-3 px-4 md:hidden">
+<a class="flex flex-col items-center justify-center text-stone-500 hover:text-yellow-400 transition-all" href="index.html">
+<span class="material-symbols-outlined">home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 hover:text-yellow-400 transition-all" href="about.html">
+<span class="material-symbols-outlined">person</span>
+</a>
+<!-- Active State: Tech Stack aligns closely with 'layers' as architecture/stack -->
+<a class="flex flex-col items-center justify-center text-yellow-500 scale-110 Active: opacity-70 transition-opacity Active: scale-95 transition-transform duration-200" href="projects.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">layers</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 hover:text-yellow-400 transition-all" href="tech-stack.html">
+<span class="material-symbols-outlined">account_tree</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 hover:text-yellow-400 transition-all" href="contact.html">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</nav>
+</body></html>

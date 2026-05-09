@@ -1,0 +1,67 @@
+This is a high-level technical prompt designed specifically to be fed into a capable coding AI (like GPT-4, Claude 3 Opus, etc.) to generate the codebase for your portfolio. It specifies the React.js (Vite) constraint while maintaining the modern, sleek, and "human" requirements previously discussed.
+​How to use this Prompt with an AI Architect:
+​Copy everything between the horizontal lines below and paste it into your AI coding tool. The AI will provide the file structure, boilerplate, and initial components needed to start the build.
+​Technical Prompt for AI Website Generation
+​Role: You are a Senior Frontend Engineer and UI/UX Designer specializing in luxury-minimalist, high-performance web experiences.
+Goal: Generate the initial codebase, file structure, and design tokens for a "Next-Generation" personal developer portfolio. This portfolio must compete aesthetically with top-tier design studios to land roles at Big Tech (FAANG+) or premier startups.
+​1. Architectural Constraints (CRITICAL)
+• ​Framework: Use React.js (Standard Single Page Application), NOT Next.js.
+• ​Build Tool: Create the project using Vite (for optimal development speed).
+• ​Language: Strict TypeScript.
+• ​Styling: Tailwind CSS.
+• ​Animations: Framer Motion (essential for the sleek feel).
+• ​Routing: React Router (latest version).
+​2. Design Philosophy: "Luxury Tech & Human Touch"
+​The site must move away from generic grids and cards. Think editorial fashion magazine meets high-end engineering.
+• ​Color Palette: Monochromatic base (pure white, very deep off-black #0A0A0A, subtle grays #A1A1AA). Use one "Human" accent color (e.g., a warm, muted terracotta #E27D60 or a soft gold #D4AF37) used sparingly for interactions only.
+• ​Typography: 
+• ​Headers (Human/Opinion): A sophisticated, elegant Serif (e.g., Playfair Display or Cormorant Garamond via Google Fonts).
+• ​Body/Data (Technical): A clean, geometric Sans-serif (e.g., Inter or Geist Sans).
+• ​Layout: Embrace asymmetrical whitespace. Large typography. Smooth, easing transitions. Nothing should "snap" into place.
+​3. File Structure and Scaffolding Request
+​Generate a standard Vite + TypeScript file structure. Organize the /src folder by features, not just component types. I need the boilerplate for:
+• ​/src/core (Design system tokens, Tailwind config, global styles)
+• ​/src/shared (Reusable UI primitives: Buttons, Input, Typography components)
+• ​/src/features/home
+• ​/src/features/projects
+• ​/src/features/lab
+​4. Code Generation: Core Components
+​Please provide the code for the following key files to establish the "Big Tech" quality level:
+​A. Tailwind Config (tailwind.config.js)
+​Set up the design tokens. Define the custom serif/sans font families, the muted color palette, and a customized "breathable" spacing scale.
+​B. Global Typography (/src/shared/components/Text.tsx)
+​Create a polymorphic Text component (<Text as="h1" variant="editorialHeader">) that enforces the serif/sans relationship across the site automatically.
+​C. The "Sleek Button" (/src/shared/components/Button.tsx)
+​A <Button> component that uses Framer Motion. It should not use standard hover effects. Instead, it should have a subtle "magnetic" effect (pulling slightly toward the cursor) or a soft background-bleed animation on hover.
+​D. Page Transition Wrapper (/src/shared/layouts/PageLayout.tsx)
+​Use Framer Motion's AnimatePresence to create a seamless, soft-fade page transition whenever React Router changes routes.
+​5. Final Output Execution Command
+​Start by generating the Vite project creation command, followed immediately by the tailwind.config.js and the typography system files described above. Do not provide dummy text; use professional, opinionated placeholder text relevant to a senior developer.
+
+To build a high-caliber portfolio using AI, you need two distinct types of prompts: one for Visual/UI Design (to visualize the "Sleek/Human" look) and one for Technical Execution (to have Gemini Pro write the actual React code).
+​Part 1: Design Prompt (For Image/UI Generation)
+​Use this prompt in an image generator or a UI design tool to see the visual "vibe" you want to replicate.
+​Prompt: > "A high-fidelity UI design for a professional developer portfolio website. Desktop view. Style: Ultra-minimalist, luxury tech, editorial layout.
+​Visuals: Use a deep charcoal background (#0A0A0A) with crisp white typography. Incorporate a mix of an elegant Serif font for headings and a clean Sans-serif for data. Feature a 'Hero Section' with asymmetrical white space and a large, soft-focus abstract glass morphism shape in the corner.
+​Human Touch: Instead of generic icons, use small, hand-drawn style underlines or subtle grainy textures. Showcase a project card that looks like a high-end magazine cover—minimal text, large professional photography, and plenty of breathing room. No 3D illustrations, no bright gradients. Professional, sleek, and intentional. 4K resolution, studio lighting, clean web design."
+
+​Part 2: Implementation Prompt (For Gemini Pro)
+​Copy and paste this entire block into Gemini Pro to generate your React.js codebase.
+​System Role: Act as a Staff Frontend Engineer and UI Architect. Your goal is to build a "Big Tech" grade portfolio using React.js (Vite), Tailwind CSS, and Framer Motion.
+​Task: Generate the foundational code for a sleek, modern portfolio.
+​Technical Constraints:
+• ​Stack: React.js (Vite) with TypeScript. No Next.js.
+• ​Animations: Use Framer Motion for all transitions. Specifically, implement a "Staggered Fade-In" for the hero section and a "Magnetic Hover" effect for navigation links.
+• ​Typography: Configure Tailwind to use a Serif font (e.g., 'Playfair Display') for headers and a Sans-serif (e.g., 'Inter') for body text.
+​Requirements for the Code:
+• ​The Layout: Create a Navbar that is transparent and blurs the background on scroll (glassmorphism).
+• ​The Hero Section: Write a component where the headline is conversational (e.g., "I build digital products with a focus on human intent and clean code.").
+• ​The Project Component: Create a ProjectCard that uses a hover-triggered expansion. When hovered, it should subtly reveal a "The Human Why" paragraph explaining the thought process behind the project.
+• ​Interactive Element: Add a "Live Status" component in the footer that displays the current time in Nigeria and a "Currently Available" pulse animation.
+​Output Request: > 1. Give me the tailwind.config.ts setup with the custom font and color tokens.
+2. Provide a single, well-structured App.tsx and a Hero.tsx component that demonstrates the "Sleek" design philosophy.
+3. Ensure the code is production-ready, clean, and follows React best practices.
+
+​Tips for Success:
+• ​The "Stitch" approach: When the AI gives you the code, if it's too long, ask it to "Generate the ProjectSection component individually" and then "Generate the ContactForm component individually." You can then "stitch" them into your main App.tsx.
+• ​The Human Touch: Once the AI generates the text, go back and manually rewrite the descriptions. Use your own voice—AI can write the code, but you provide the soul.
