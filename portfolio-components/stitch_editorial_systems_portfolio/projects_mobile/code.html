@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>S.A. PORTFOLIO - Projects</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            /* Minimalist grain texture */
+            background-color: #131313;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container": "#20201f",
+                    "surface-bright": "#393939",
+                    "tertiary-fixed": "#e2e2e2",
+                    "surface-variant": "#353535",
+                    "surface": "#131313",
+                    "on-secondary-fixed": "#291427",
+                    "surface-dim": "#131313",
+                    "on-surface": "#e5e2e1",
+                    "secondary-fixed-dim": "#debdd6",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "on-primary-fixed-variant": "#574500",
+                    "outline": "#99907c",
+                    "on-secondary-container": "#cfafc7",
+                    "inverse-surface": "#e5e2e1",
+                    "tertiary-container": "#b2b3b3",
+                    "inverse-primary": "#735c00",
+                    "on-tertiary-container": "#434546",
+                    "primary-fixed-dim": "#e9c349",
+                    "inverse-on-surface": "#313030",
+                    "surface-tint": "#e9c349",
+                    "on-surface-variant": "#d0c5af",
+                    "error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-container-lowest": "#0e0e0e",
+                    "secondary-fixed": "#fbd8f2",
+                    "surface-container-high": "#2a2a2a",
+                    "secondary-container": "#5a4156",
+                    "on-primary": "#3c2f00",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary": "#2f3131",
+                    "background": "#131313",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "primary-fixed": "#ffe088",
+                    "on-secondary-fixed-variant": "#583f53",
+                    "surface-container-highest": "#353535",
+                    "on-secondary": "#40293c",
+                    "on-primary-container": "#554300",
+                    "tertiary": "#cecece",
+                    "outline-variant": "#4d4635",
+                    "on-background": "#e5e2e1",
+                    "primary": "#f2ca50",
+                    "secondary": "#debdd6",
+                    "primary-container": "#d4af37",
+                    "on-primary-fixed": "#241a00",
+                    "on-error": "#690005",
+                    "surface-container-low": "#1c1b1b",
+                    "error": "#ffb4ab"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "bento-gap": "16px",
+                    "unit": "8px",
+                    "margin-edge": "64px",
+                    "section-gap": "160px"
+            },
+            "fontFamily": {
+                    "h2": [
+                            "notoSerif"
+                    ],
+                    "display-xl": [
+                            "notoSerif"
+                    ],
+                    "caption": [
+                            "inter"
+                    ],
+                    "body-lg": [
+                            "inter"
+                    ],
+                    "nav-link": [
+                            "inter"
+                    ],
+                    "body-md": [
+                            "inter"
+                    ],
+                    "h1": [
+                            "notoSerif"
+                    ]
+            },
+            "fontSize": {
+                    "h2": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display-xl": [
+                            "72px",
+                            {
+                                    "lineHeight": "1.1",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "caption": [
+                            "11px",
+                            {
+                                    "lineHeight": "1.4",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "letterSpacing": "0.01em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "nav-link": [
+                            "12px",
+                            {
+                                    "lineHeight": "1.0",
+                                    "letterSpacing": "0.15em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-md": [
+                            "15px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "letterSpacing": "0.02em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "h1": [
+                            "48px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen antialiased flex flex-col md:hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-stone-950/80 backdrop-blur-xl border-b border-white/10 flat no shadows text-yellow-600 dark:text-yellow-500 font-serif uppercase tracking-[0.2em] text-sm flex justify-between items-center px-6 py-4">
+<button aria-label="Menu" class="hover:text-yellow-500 transition-colors duration-300 focus:outline-none">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+</button>
+<span class="text-lg font-serif tracking-widest text-yellow-500 dark:text-yellow-500">S.A. PORTFOLIO</span>
+<button aria-label="More" class="hover:text-yellow-500 transition-colors duration-300 focus:outline-none">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</header>
+<!-- Main Content - Vertical Projects Scroll -->
+<main class="flex-grow pt-20 pb-28 flex flex-col gap-0 w-full">
+<!-- Project 1 -->
+<article class="relative w-full min-h-[90vh] flex flex-col justify-end border-b border-white/10 overflow-hidden">
+<!-- Background Image Placeholder -->
+<div class="absolute inset-0 z-0">
+<img alt="Project Background" class="w-full h-full object-cover opacity-60" data-alt="A highly detailed architectural visualization of a futuristic data center bathed in moody, low-key lighting. The scene features rows of monolithic servers glowing with subtle muted gold and dim grey neon accents against a charcoal, minimalist environment. The aesthetic is technical, elite, and cinematic, emphasizing clean geometric lines and deep shadows typical of a luxury architecture journal but applied to high-tech infrastructure." src="https://lh3.googleusercontent.com/aida/ADBb0uhkdauUyLvz5eQdEGv5Lbc0I8U9w6nBcCIGRsCEXe4C3_stUrGjVWxbBdl-_jtjLxgZWSG0IuD1ZuhU5qPOa4_bY3C2IcxpgEKvgRnDwnBRqrU7a-p_PpxbDeTHywenT-wzO2Q60INyJsFqv7eXknKDONYhYBPw0xYmhfe0zA_Ip7Jjt_XfLZutf4z3JHlJuMtM2ql7H76TbK7S9Y3TFq6AX97mG9YbGla4uiD7mhZBuYEgAGWkFCerB_e6"/>
+<!-- Gradient Overlay for readability -->
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+</div>
+<!-- Content -->
+<div class="relative z-10 p-6 flex flex-col gap-unit">
+<div class="flex items-center gap-2 mb-2">
+<span class="font-caption text-caption text-primary uppercase tracking-widest border border-primary/30 px-2 py-1 rounded backdrop-blur-md bg-surface/20">System Architecture</span>
+<span class="font-caption text-caption text-on-surface-variant">2024.Q1</span>
+</div>
+<h2 class="font-h1 text-h1 text-on-surface mb-2 tracking-tight">Nexus Core Engine</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 max-w-sm">
+                    A distributed event-streaming platform designed to process high-throughput financial telemetry with sub-millisecond latency. Built entirely on a decoupled microservices mesh.
+                </p>
+<!-- Tech Stack Tags (Glassmorphism) -->
+<div class="flex flex-wrap gap-2 mb-8">
+<span class="font-caption text-caption text-on-surface border border-white/10 bg-white/5 backdrop-blur-xl px-3 py-1.5 rounded-full">KUBERNETES</span>
+<span class="font-caption text-caption text-on-surface border border-white/10 bg-white/5 backdrop-blur-xl px-3 py-1.5 rounded-full">GO</span>
+<span class="font-caption text-caption text-on-surface border border-white/10 bg-white/5 backdrop-blur-xl px-3 py-1.5 rounded-full">KAFKA</span>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-3">
+<button class="w-full font-nav-link text-nav-link text-primary border border-primary bg-primary/5 hover:bg-primary/10 transition-colors py-4 rounded flex justify-center items-center gap-2">
+                        View Case Study <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+<div class="flex gap-3">
+<button class="flex-1 font-nav-link text-nav-link text-on-surface border border-white/20 bg-transparent hover:bg-white/5 transition-colors py-3 rounded flex justify-center items-center gap-2">
+<span class="material-symbols-outlined text-sm">play_circle</span> Live Sequence
+                        </button>
+<button class="flex-1 font-nav-link text-nav-link text-on-surface border border-white/20 bg-transparent hover:bg-white/5 transition-colors py-3 rounded flex justify-center items-center gap-2">
+<span class="material-symbols-outlined text-sm">code</span> Source Code
+                        </button>
+</div>
+</div>
+</div>
+</article>
+<!-- Project 2 -->
+<article class="relative w-full min-h-[90vh] flex flex-col justify-end border-b border-white/10 overflow-hidden">
+<!-- Background Image Placeholder -->
+<div class="absolute inset-0 z-0">
+<img alt="Project Background" class="w-full h-full object-cover opacity-60" data-alt="Abstract macro photography of a silicon wafer or intricate circuit board glowing with warm amber and deep charcoal tones. The depth of field is shallow, creating a luxurious, blurred background (bokeh) that contrasts with the razor-sharp focus on the metallic pathways in the foreground. The lighting suggests a premium, technical aesthetic, fitting for a sophisticated engineering portfolio." src="https://lh3.googleusercontent.com/aida/ADBb0ugz9MbsNQMsYEFa2kY8k3RxPELchFT9uSBq18dMXabY2yyRDOVYLzqwPnJogQaOJCdkbeeGFSg3w4otvXAjeanQybiYsg13Uiy3gdQSRKZE5McsngiQJzj-5JhKbfqzg1TlSgFgCfVGywmoaWiA8oBEZ_AQaY5F2uDls2-lpoFZwqiCY9bZWiGcvjtwb-1rR7en_zSg_0JbTyD5Nf4tvHzoWK4AZ36Drrz_D7VLTDGgBb6oeoK3Xg8taY7qUdcmEeof_BCQgAtzuVM"/>
+<!-- Gradient Overlay for readability -->
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+</div>
+<!-- Content -->
+<div class="relative z-10 p-6 flex flex-col gap-unit">
+<div class="flex items-center gap-2 mb-2">
+<span class="font-caption text-caption text-primary uppercase tracking-widest border border-primary/30 px-2 py-1 rounded backdrop-blur-md bg-surface/20">Data Pipeline</span>
+<span class="font-caption text-caption text-on-surface-variant">2023.Q4</span>
+</div>
+<h2 class="font-h1 text-h1 text-on-surface mb-2 tracking-tight">Aether Analytics</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 max-w-sm">
+                    Real-time visualization dashboard processing multi-terabyte datasets. Features a custom WebGL rendering engine to display complex network topologies seamlessly.
+                </p>
+<!-- Tech Stack Tags (Glassmorphism) -->
+<div class="flex flex-wrap gap-2 mb-8">
+<span class="font-caption text-caption text-on-surface border border-white/10 bg-white/5 backdrop-blur-xl px-3 py-1.5 rounded-full">REACT</span>
+<span class="font-caption text-caption text-on-surface border border-white/10 bg-white/5 backdrop-blur-xl px-3 py-1.5 rounded-full">WEBGL</span>
+<span class="font-caption text-caption text-on-surface border border-white/10 bg-white/5 backdrop-blur-xl px-3 py-1.5 rounded-full">PYTHON</span>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col gap-3">
+<button class="w-full font-nav-link text-nav-link text-primary border border-primary bg-primary/5 hover:bg-primary/10 transition-colors py-4 rounded flex justify-center items-center gap-2">
+                        View Case Study <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+<div class="flex gap-3">
+<button class="flex-1 font-nav-link text-nav-link text-on-surface border border-white/20 bg-transparent hover:bg-white/5 transition-colors py-3 rounded flex justify-center items-center gap-2">
+<span class="material-symbols-outlined text-sm">play_circle</span> Live Sequence
+                        </button>
+<button class="flex-1 font-nav-link text-nav-link text-on-surface border border-white/20 bg-transparent hover:bg-white/5 transition-colors py-3 rounded flex justify-center items-center gap-2">
+<span class="material-symbols-outlined text-sm">code</span> Source Code
+                        </button>
+</div>
+</div>
+</div>
+</article>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] z-50 flex justify-around items-center py-3 px-4 bg-stone-900/40 backdrop-blur-2xl shadow-2xl rounded-full border border-white/10 max-w-md font-sans text-[10px] tracking-tighter uppercase">
+<a class="flex flex-col items-center justify-center text-stone-500 hover:text-yellow-400 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 hover:text-yellow-400 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</a>
+<!-- Active Tab: Layers mapped to 'Projects' intentionally -->
+<a class="flex flex-col items-center justify-center text-yellow-500 scale-110 hover:text-yellow-400 transition-all opacity-70" href="#">
+<span class="material-symbols-outlined" data-icon="layers" data-weight="fill" style="font-variation-settings: 'FILL' 1;">layers</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 hover:text-yellow-400 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="account_tree">account_tree</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 hover:text-yellow-400 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</a>
+</nav>
+</body></html>

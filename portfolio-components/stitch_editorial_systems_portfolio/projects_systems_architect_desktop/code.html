@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Systems Architect - Projects</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Noto+Serif:wght@400;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#93000a",
+                        "surface-tint": "#e9c349",
+                        "outline-variant": "#4d4635",
+                        "on-secondary-fixed-variant": "#583f53",
+                        "tertiary": "#cecece",
+                        "surface-bright": "#393939",
+                        "surface-dim": "#131313",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "surface-container-low": "#1c1b1b",
+                        "primary-fixed": "#ffe088",
+                        "error": "#ffb4ab",
+                        "background": "#131313",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-container-highest": "#353535",
+                        "on-background": "#e5e2e1",
+                        "tertiary-container": "#b2b3b3",
+                        "on-primary-fixed-variant": "#574500",
+                        "secondary-fixed-dim": "#debdd6",
+                        "on-surface": "#e5e2e1",
+                        "on-surface-variant": "#d0c5af",
+                        "on-tertiary": "#2f3131",
+                        "on-tertiary-container": "#434546",
+                        "tertiary-fixed": "#e2e2e2",
+                        "surface": "#131313",
+                        "secondary-container": "#5a4156",
+                        "on-secondary-container": "#cfafc7",
+                        "surface-variant": "#353535",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "primary-fixed-dim": "#e9c349",
+                        "surface-container": "#20201f",
+                        "secondary": "#debdd6",
+                        "on-error-container": "#ffdad6",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-container-lowest": "#0e0e0e",
+                        "secondary-fixed": "#fbd8f2",
+                        "on-primary-container": "#554300",
+                        "on-secondary-fixed": "#291427",
+                        "inverse-primary": "#735c00",
+                        "on-primary-fixed": "#241a00",
+                        "primary": "#f2ca50",
+                        "on-primary": "#3c2f00",
+                        "inverse-on-surface": "#313030",
+                        "on-error": "#690005",
+                        "outline": "#99907c",
+                        "primary-container": "#d4af37",
+                        "on-secondary": "#40293c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-edge": "64px",
+                        "bento-gap": "16px",
+                        "gutter": "24px",
+                        "unit": "8px",
+                        "section-gap": "160px"
+                    },
+                    "fontFamily": {
+                        "caption": ["inter"],
+                        "h1": ["notoSerif"],
+                        "body-lg": ["inter"],
+                        "nav-link": ["inter"],
+                        "display-xl": ["notoSerif"],
+                        "body-md": ["inter"],
+                        "h2": ["notoSerif"]
+                    },
+                    "fontSize": {
+                        "caption": ["11px", { "lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "400" }],
+                        "h1": ["48px", { "lineHeight": "1.2", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400" }],
+                        "nav-link": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "600" }],
+                        "display-xl": ["72px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "body-md": ["15px", { "lineHeight": "1.6", "letterSpacing": "0.02em", "fontWeight": "400" }],
+                        "h2": ["32px", { "lineHeight": "1.3", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #131313;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+        }
+        .glass-panel {
+            backdrop-filter: blur(32px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="text-on-background bg-background min-h-screen flex flex-col antialiased">
+<!-- TopAppBar (Hidden on Mobile, Visible on md+) -->
+<header class="hidden md:flex flex justify-between items-center w-full px-12 py-8 bg-transparent fixed top-0 z-40 border-none flat no shadows">
+<div class="text-xl font-serif font-black tracking-widest text-slate-100 dark:text-slate-50 uppercase">
+            SYSTEMS_ARCHITECT
+        </div>
+<nav class="flex gap-8">
+<a class="text-[#D4AF37] border-b border-[#D4AF37] hover:text-white transition-colors duration-300 opacity-70 transition-opacity pb-1 font-nav-link text-nav-link uppercase" href="#">Systems</a>
+<a class="text-slate-400 hover:text-white transition-colors duration-300 pb-1 font-nav-link text-nav-link uppercase" href="#">Automation</a>
+<a class="text-slate-400 hover:text-white transition-colors duration-300 pb-1 font-nav-link text-nav-link uppercase" href="#">Documentation</a>
+<a class="text-slate-400 hover:text-white transition-colors duration-300 pb-1 font-nav-link text-nav-link uppercase" href="#">Inquiry</a>
+</nav>
+<div class="flex gap-4">
+<button class="text-slate-400 hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined">terminal</span>
+</button>
+<button class="text-slate-400 hover:text-white transition-colors duration-300">
+<span class="material-symbols-outlined">info</span>
+</button>
+</div>
+</header>
+<main class="flex-grow w-full pb-32 md:pb-0">
+<!-- Project 1: Aegis Core -->
+<section class="relative min-h-screen w-full flex items-end pb-32 px-margin-edge bg-surface-container-lowest" data-alt="A highly abstract, futuristic server room bathed in deep amber and shadow, representing 'Aegis Core'. Glowing data streams interlock in a complex, rigid grid structure. The aesthetic is extremely minimalist dark-mode, relying on high contrast between pure black background grain and sharp, technical gold geometric lines. The mood is secure, elite, and intensely technical." style="background-image: url('https://lh3.googleusercontent.com/aida/ADBb0ugz9MbsNQMsYEFa2kY8k3RxPELchFT9uSBq18dMXabY2yyRDOVYLzqwPnJogQaOJCdkbeeGFSg3w4otvXAjeanQybiYsg13Uiy3gdQSRKZE5McsngiQJzj-5JhKbfqzg1TlSgFgCfVGywmoaWiA8oBEZ_AQaY5F2uDls2-lpoFZwqiCY9bZWiGcvjtwb-1rR7en_zSg_0JbTyD5Nf4tvHzoWK4AZ36Drrz_D7VLTDGgBb6oeoK3Xg8taY7qUdcmEeof_BCQgAtzuVM'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+<div class="relative z-10 w-full max-w-6xl mx-auto flex flex-col md:flex-row gap-gutter justify-between items-end">
+<div class="flex-1">
+<span class="font-caption text-caption text-primary-container tracking-widest uppercase mb-4 block">01 / Infrastructure Security</span>
+<h1 class="font-display-xl text-display-xl text-on-background mb-6">Aegis Core</h1>
+<div class="flex flex-wrap gap-4 mb-8">
+<span class="font-caption text-caption text-on-surface-variant border border-outline/30 px-3 py-1 rounded-sm glass-panel">Kubernetes</span>
+<span class="font-caption text-caption text-on-surface-variant border border-outline/30 px-3 py-1 rounded-sm glass-panel">Go</span>
+<span class="font-caption text-caption text-on-surface-variant border border-outline/30 px-3 py-1 rounded-sm glass-panel">Terraform</span>
+<span class="font-caption text-caption text-on-surface-variant border border-outline/30 px-3 py-1 rounded-sm glass-panel">Zero-Trust</span>
+</div>
+</div>
+<div class="flex flex-col gap-4 min-w-[200px]">
+<button class="w-full text-left font-nav-link text-nav-link text-primary-container border border-primary-container/50 px-6 py-4 glass-panel hover:bg-white/5 transition-all flex justify-between items-center group">
+                        View Case Study
+                        <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<button class="w-full text-left font-nav-link text-nav-link text-on-surface-variant border border-outline/30 px-6 py-4 glass-panel hover:bg-white/5 transition-all flex justify-between items-center group">
+                        Live Sequence
+                        <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">monitoring</span>
+</button>
+<button class="w-full text-left font-nav-link text-nav-link text-on-surface-variant border border-outline/30 px-6 py-4 glass-panel hover:bg-white/5 transition-all flex justify-between items-center group">
+                        Source Code
+                        <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">code</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Project 2: Synapse Protocol -->
+<section class="relative min-h-screen w-full flex items-end pb-32 px-margin-edge bg-surface" data-alt="A conceptual visualization of 'Synapse Protocol' showing delicate, translucent network nodes connecting in a vast dark void. The lines connecting the nodes pulse with a subtle, muted gold light. The composition is highly asymmetric, focusing on a cluster of nodes in the bottom right corner, leaving expansive negative space above. The visual language is sophisticated glassmorphism over a dark, grainy texture." style="background-image: url('https://lh3.googleusercontent.com/aida/ADBb0uhkdauUyLvz5eQdEGv5Lbc0I8U9w6nBcCIGRsCEXe4C3_stUrGjVWxbBdl-_jtjLxgZWSG0IuD1ZuhU5qPOa4_bY3C2IcxpgEKvgRnDwnBRqrU7a-p_PpxbDeTHywenT-wzO2Q60INyJsFqv7eXknKDONYhYBPw0xYmhfe0zA_Ip7Jjt_XfLZutf4z3JHlJuMtM2ql7H76TbK7S9Y3TFq6AX97mG9YbGla4uiD7mhZBuYEgAGWkFCerB_e6'); background-size: cover; background-position: center;">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+<div class="relative z-10 w-full max-w-6xl mx-auto flex flex-col md:flex-row gap-gutter justify-between items-end">
+<div class="flex-1">
+<span class="font-caption text-caption text-primary-container tracking-widest uppercase mb-4 block">02 / Distributed Automation</span>
+<h1 class="font-display-xl text-display-xl text-on-background mb-6">Synapse Protocol</h1>
+<div class="flex flex-wrap gap-4 mb-8">
+<span class="font-caption text-caption text-on-surface-variant border border-outline/30 px-3 py-1 rounded-sm glass-panel">Rust</span>
+<span class="font-caption text-caption text-on-surface-variant border border-outline/30 px-3 py-1 rounded-sm glass-panel">gRPC</span>
+<span class="font-caption text-caption text-on-surface-variant border border-outline/30 px-3 py-1 rounded-sm glass-panel">Kafka</span>
+</div>
+</div>
+<div class="flex flex-col gap-4 min-w-[200px]">
+<button class="w-full text-left font-nav-link text-nav-link text-primary-container border border-primary-container/50 px-6 py-4 glass-panel hover:bg-white/5 transition-all flex justify-between items-center group">
+                        View Case Study
+                        <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<button class="w-full text-left font-nav-link text-nav-link text-on-surface-variant border border-outline/30 px-6 py-4 glass-panel hover:bg-white/5 transition-all flex justify-between items-center group">
+                        Live Sequence
+                        <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">monitoring</span>
+</button>
+<button class="w-full text-left font-nav-link text-nav-link text-on-surface-variant border border-outline/30 px-6 py-4 glass-panel hover:bg-white/5 transition-all flex justify-between items-center group">
+                        Source Code
+                        <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">code</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Hidden on Web, Visible on Mobile) -->
+<nav class="md:hidden fixed bottom-8 left-1/2 -translate-x-1/2 z-50 flex justify-around items-center px-8 py-3 gap-8 bg-slate-900/40 backdrop-blur-3xl dark:bg-black/40 w-auto min-w-[400px] rounded-full border border-white/10 shadow-2xl">
+<a class="flex flex-col items-center justify-center text-[#D4AF37] scale-110 transition-transform scale-95 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1">layers</span>
+<span class="font-mono text-[10px] uppercase tracking-widest text-[#D4AF37]">Systems</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-white hover:bg-white/5 rounded-full transition-all p-2" href="#">
+<span class="material-symbols-outlined mb-1">settings_input_component</span>
+<span class="font-mono text-[10px] uppercase tracking-widest text-slate-500">Automation</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-white hover:bg-white/5 rounded-full transition-all p-2" href="#">
+<span class="material-symbols-outlined mb-1">description</span>
+<span class="font-mono text-[10px] uppercase tracking-widest text-slate-500">Documentation</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 hover:text-white hover:bg-white/5 rounded-full transition-all p-2" href="#">
+<span class="material-symbols-outlined mb-1">mail</span>
+<span class="font-mono text-[10px] uppercase tracking-widest text-slate-500">Inquiry</span>
+</a>
+</nav>
+</body></html>
