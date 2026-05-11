@@ -1,11 +1,13 @@
 import About from "./components/About";
+import Contact from "./components/Contact";
 import Hero from "./components/Hero";
 import Projects from "./components/Projects";
 
 const links = [
-  { href: "#hero", label: "Hero" },
+  { href: "#home", label: "Home" },
   { href: "#about", label: "About" },
-  { href: "#projects", label: "Projects" }
+  { href: "#projects", label: "Projects" },
+  { href: "#contact", label: "Contact" }
 ];
 
 export default function App() {
@@ -29,11 +31,26 @@ export default function App() {
         </nav>
       </header>
 
-      <main>
+      <main className="pb-28 md:pb-0">
         <Hero />
         <About />
         <Projects />
+        <Contact />
       </main>
+
+      <nav className="fixed bottom-4 left-1/2 z-50 flex w-[90%] max-w-md -translate-x-1/2 items-center justify-between rounded-full border border-white/15 bg-black/45 px-6 py-3 backdrop-blur-2xl shadow-[0_10px_30px_rgba(0,0,0,0.45)] md:hidden">
+        {links.map((link, index) => (
+          <a
+            key={link.href}
+            className={`rounded-full px-3 py-2 font-technical text-[10px] uppercase tracking-[0.16em] transition ${
+              index === 0 ? "text-gold" : "text-ink/65 hover:text-ink"
+            }`}
+            href={link.href}
+          >
+            {link.label}
+          </a>
+        ))}
+      </nav>
     </div>
   );
 }

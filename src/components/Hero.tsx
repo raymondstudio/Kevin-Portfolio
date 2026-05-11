@@ -1,27 +1,18 @@
-const stats = [
-  { label: "LATENCY AVG", value: "12.4ms" },
-  { label: "UPTIME TARGET", value: "99.999%" },
-  { label: "CURRENT NODE", value: "US-EAST-1" }
-];
-
 export default function Hero() {
   return (
-    <section
-      className="relative isolate overflow-hidden border-b border-white/10 bg-charcoal"
-      id="hero"
-    >
+    <section className="relative isolate overflow-hidden border-b border-white/10 bg-charcoal" id="home">
       <div className="absolute inset-0">
         <img
-          alt="Portrait of Adongo Kevin"
-          className="h-full w-full object-cover object-[78%_center] opacity-30 md:ml-auto md:w-1/2 md:opacity-85"
+          alt="Portrait of Adongo Kelvin"
+          className="h-full w-full object-cover object-[35%_18%] opacity-[0.72] md:ml-auto md:w-[56%] md:object-[82%_20%] md:opacity-95"
           src="/assets/adongo-kelvin.png"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-charcoal via-charcoal/90 to-charcoal/20" />
-        <div className="absolute inset-0 bg-gradient-to-t from-charcoal to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-r from-charcoal/95 via-charcoal/65 to-charcoal/25 md:from-charcoal md:via-charcoal/78 md:to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/15 to-charcoal/30" />
       </div>
 
       <div className="relative mx-auto flex min-h-[90vh] w-full max-w-6xl flex-col justify-center px-5 py-16 md:px-8">
-        <span className="mb-8 inline-flex w-fit items-center gap-2 rounded-full border border-gold/25 bg-black/20 px-4 py-2 font-technical text-xs uppercase tracking-[0.2em] text-gold shadow-glow">
+        <span className="mb-8 inline-flex w-fit items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2 font-technical text-xs uppercase tracking-[0.2em] text-gold shadow-glow">
           <span className="h-2 w-2 rounded-full bg-gold" />
           Systems Live
         </span>
@@ -31,11 +22,11 @@ export default function Hero() {
             <h1 className="font-serifDisplay text-5xl leading-[1.05] md:text-7xl">
               Adongo
               <br />
-              <span className="text-[#D4AF37]">Kevin</span>
+              <span className="text-[#D4AF37]">Kelvin</span>
             </h1>
             <p className="mt-8 max-w-2xl border-l border-white/20 pl-5 font-technical text-base leading-relaxed text-ink/85 md:text-lg">
-              Designing and deploying high-performance automation frameworks and
-              scalable architectures for elite technical environments.
+              Designing scalable automation architectures and resilient digital infrastructure
+              as a Systems and Automation Engineer.
             </p>
           </div>
 
@@ -49,18 +40,18 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="mt-14 grid max-w-3xl grid-cols-2 gap-4 border-t border-white/20 pt-6 md:grid-cols-3">
-          {stats.map((stat) => (
-            <article key={stat.label}>
-              <p className="font-technical text-[10px] uppercase tracking-[0.2em] text-muted">
-                {stat.label}
-              </p>
-              <p className="mt-1 font-technical text-sm tracking-[0.12em] text-ink">
-                {stat.value}
-              </p>
-            </article>
-          ))}
-        </div>
+        <article className="mt-12 grid max-w-xl grid-cols-2 gap-4 rounded-3xl border border-white/20 bg-black/35 px-5 py-5 backdrop-blur-xl md:mt-14">
+          <div>
+            <p className="font-technical text-[10px] uppercase tracking-[0.2em] text-muted">
+              System Status
+            </p>
+            <p className="mt-2 font-technical text-3xl text-ink">Nominal</p>
+          </div>
+          <div className="text-right">
+            <p className="font-technical text-[10px] uppercase tracking-[0.2em] text-muted">Uptime</p>
+            <p className="mt-2 font-technical text-3xl text-gold">99.99%</p>
+          </div>
+        </article>
       </div>
     </section>
   );

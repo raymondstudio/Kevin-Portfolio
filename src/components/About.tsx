@@ -40,13 +40,14 @@ export default function About() {
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-16 px-5 py-20 md:px-8">
         <div className="grid gap-8 md:grid-cols-2 md:items-center">
           <div>
-            <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">
-              Identity & Approach
-            </p>
-            <h2 className="mt-4 font-serifDisplay text-4xl md:text-6xl">The Architect</h2>
+            <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">About</p>
+            <h2 className="mt-4 font-serifDisplay text-4xl md:text-6xl">
+              Systems &amp; Automation Engineer
+            </h2>
             <p className="mt-6 max-w-xl font-technical text-base leading-relaxed text-ink/80">
-              I design technical blueprints with editorial precision, balancing system depth
-              and human-centered clarity.
+              I build automation systems that reduce operational friction, strengthen platform
+              reliability, and scale with business growth. My work blends architecture discipline,
+              clear documentation, and practical engineering execution.
             </p>
           </div>
           <div className="overflow-hidden rounded border border-white/15">
