@@ -6,28 +6,46 @@ type Project = {
   description: string;
   tags: string[];
   image: string;
+  liveUrl?: string;
+  caseStudyUrl?: string;
 };
 
 const projects: Project[] = [
   {
-    id: "nexus-core-engine",
-    title: "Nexus Core Engine",
+    id: "navigation-app",
+    title: "Indoor Navigation App",
     category: "System Architecture",
     year: "2024.Q1",
     description:
-      "Distributed event-streaming platform for high-throughput financial telemetry with sub-millisecond processing latency.",
-    tags: ["Kubernetes", "Go", "Kafka"],
-    image: "/assets/project-nexus.png"
+      "Built a fully functional and responsive Navigation App that helps university students locate and go any where on Campus.",
+    tags: ["Figma", "React Native", "React"],
+    image: "/assets/project-nexus.png",
+    liveUrl: "https://example.com/navigation-app",
+    caseStudyUrl: "#navigation-app"
   },
   {
-    id: "aether-analytics",
-    title: "Aether Analytics",
-    category: "Data Pipeline",
-    year: "2023.Q4",
+    id: "medisphere",
+    title: "Medisphere",
+    category: "Healthcare Platform",
+    year: "2025.Q4",
     description:
-      "Real-time visualization stack for multi-terabyte datasets with custom rendering for complex network topology insights.",
-    tags: ["React", "WebGL", "Python"],
-    image: "/assets/project-aether.png"
+      "Real-time symptoms diagnosis using powerful AI models to diagnose patient symptoms in seconds with over 90% accuracy.",
+    tags: ["React", "Figma", "Python"],
+    image: "/assets/project-aether.png",
+    liveUrl: "https://example.com/medisphere",
+    caseStudyUrl: "#medisphere"
+  },
+  {
+    id: "pulse-guard",
+    title: "Pulse Guard",
+    category: "Data Analytics",
+    year: "2026.Q4",
+    description:
+      "An Electricity power maintenance and mangement application, made to observe and optimize tasks.",
+    tags: ["React", "Figma", "Python"],
+    image: "/assets/project-aether.png",
+    liveUrl: "https://example.com/pulse-guard",
+    caseStudyUrl: "#pulse-guard"
   }
 ];
 
@@ -37,10 +55,9 @@ export default function Projects() {
       <div className="mx-auto w-full max-w-6xl px-5 py-20 md:px-8">
         <div className="mb-12">
           <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">Projects</p>
-          <h2 className="mt-3 font-serifDisplay text-4xl md:text-6xl">Selected Systems</h2>
+          <h2 className="mt-3 font-serifDisplay text-4xl md:text-6xl">Selected Projects</h2>
           <p className="mt-4 max-w-2xl font-technical text-sm leading-relaxed text-ink/75 md:text-base">
-            A unified desktop and mobile project presentation using responsive section cards and
-            image overlays inspired by the source exports.
+            A unified presentation of functional projects I have built and designed over time.
           </p>
         </div>
 
@@ -81,12 +98,35 @@ export default function Projects() {
                 </div>
 
                 <div className="flex flex-col gap-3 md:min-w-52">
-                  <button className="rounded border border-gold/70 px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] text-gold transition hover:bg-gold/10">
-                    View Case Study
-                  </button>
-                  <button className="rounded border border-white/30 px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] text-ink/85 transition hover:bg-white/5">
-                    Live Sequence
-                  </button>
+                  {project.caseStudyUrl ? (
+                    <a
+                      href={project.caseStudyUrl}
+                      className="rounded border border-gold/70 px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] text-gold transition hover:bg-gold/10"
+                      aria-label={`View case study for ${project.title}`}
+                    >
+                      View Case Study
+                    </a>
+                  ) : (
+                    <button className="rounded border border-gold/70 px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] text-gold transition hover:bg-gold/10" disabled>
+                      View Case Study
+                    </button>
+                  )}
+
+                  {project.liveUrl ? (
+                    <a
+                      href={project.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded border border-white/30 px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] text-ink/85 transition hover:bg-white/5 hover:translate-y-[-2px] hover:scale-[1.01]"
+                      aria-label={`Open live version of ${project.title}`}
+                    >
+                      Live Sequence
+                    </a>
+                  ) : (
+                    <button className="rounded border border-white/30 px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] text-ink/85 transition hover:bg-white/5" disabled>
+                      Live Sequence
+                    </button>
+                  )}
                 </div>
               </div>
             </article>

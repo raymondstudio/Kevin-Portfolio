@@ -4,7 +4,7 @@ export default function Hero() {
       <div className="absolute inset-0">
         <img
           alt="Portrait of Adongo Kelvin"
-          className="h-full w-full object-cover object-[35%_18%] opacity-[0.72] md:ml-auto md:w-[56%] md:object-[82%_20%] md:opacity-95"
+          className="h-full w-full object-cover object-[50%_32%] opacity-[0.72] md:ml-auto md:w-[56%] md:object-[82%_20%] md:opacity-95"
           src="/assets/adongo-kelvin.png"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-charcoal/95 via-charcoal/65 to-charcoal/25 md:from-charcoal md:via-charcoal/78 md:to-transparent" />
@@ -12,10 +12,6 @@ export default function Hero() {
       </div>
 
       <div className="relative mx-auto flex min-h-[90vh] w-full max-w-6xl flex-col justify-center px-5 py-16 md:px-8">
-        <span className="mb-8 inline-flex w-fit items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2 font-technical text-xs uppercase tracking-[0.2em] text-gold shadow-glow">
-          <span className="h-2 w-2 rounded-full bg-gold" />
-          Systems Live
-        </span>
 
         <div className="flex flex-col gap-10 md:flex-row md:items-end md:justify-between">
           <div className="max-w-3xl">
@@ -31,25 +27,33 @@ export default function Hero() {
           </div>
 
           <div className="flex gap-3 md:flex-col">
-            <button className="rounded border border-gold/70 px-5 py-3 font-technical text-xs uppercase tracking-[0.18em] text-gold transition hover:bg-gold/10">
-              Initiate Sequence
+            <a href="./public/docs/Adongo-KelvinCV.docx" download="Adongo-KelvinCV.docx"><button className="rounded border border-gold/70 px-5 py-5 font-technical text-xs uppercase tracking-[0.18em] text-gold transition hover:bg-gold/10">
+              Download CV
             </button>
-            <button className="rounded border border-white/30 px-5 py-3 font-technical text-xs uppercase tracking-[0.18em] text-ink/85 transition hover:bg-white/5">
-              View Schematics
+            </a>
+           <a href="#contact"><button className="rounded border border-white/30 px-7 py-5 font-technical text-xs uppercase tracking-[0.18em] text-ink/85 transition hover:bg-white/5">
+             Contact Me
             </button>
+            </a>
           </div>
         </div>
 
-        <article className="mt-12 grid max-w-xl grid-cols-2 gap-4 rounded-3xl border border-white/20 bg-black/35 px-5 py-5 backdrop-blur-xl md:mt-14">
-          <div>
-            <p className="font-technical text-[10px] uppercase tracking-[0.2em] text-muted">
-              System Status
-            </p>
-            <p className="mt-2 font-technical text-3xl text-ink">Nominal</p>
+        <article className="mt-10 flex max-w-md items-center justify-between gap-4 rounded-2xl border border-white/10 bg-black/30 px-4 py-3 backdrop-blur-sm md:mt-12">
+          <div className="flex items-center gap-4">
+            <div className="h-10 w-10 rounded-full bg-gradient-to-br from-gold/80 via-gold to-yellow-300 shadow-[0_6px_24px_rgba(242,202,80,0.18)] flex items-center justify-center">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-black">
+                <path d="M12 2v6" stroke="#000" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                <path d="M6 12h12" stroke="#000" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </div>
+            <div>
+              <p className="font-technical text-[10px] uppercase tracking-[0.18em] text-muted">Availability</p>
+              <p className="mt-1 font-technical text-lg text-ink">Open for collaboration</p>
+            </div>
           </div>
           <div className="text-right">
-            <p className="font-technical text-[10px] uppercase tracking-[0.2em] text-muted">Uptime</p>
-            <p className="mt-2 font-technical text-3xl text-gold">99.99%</p>
+            <p className="font-technical text-[10px] uppercase tracking-[0.18em] text-muted">Updated</p>
+            <p className="mt-1 font-technical text-lg text-gold">2026</p>
           </div>
         </article>
       </div>

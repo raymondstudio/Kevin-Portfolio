@@ -4,18 +4,18 @@ import Hero from "./components/Hero";
 import Projects from "./components/Projects";
 
 const links = [
-  { href: "#home", label: "Home" },
-  { href: "#about", label: "About" },
-  { href: "#projects", label: "Projects" },
-  { href: "#contact", label: "Contact" }
+  { href: "#home", label: "Home", icon: "home" },
+  { href: "#about", label: "About", icon: "person" },
+  { href: "#projects", label: "Projects", icon: "layers" },
+  { href: "#contact", label: "Contact", icon: "mail" }
 ];
 
 export default function App() {
   return (
     <div className="bg-charcoal text-ink">
-      <header className="sticky top-0 z-50 border-b border-white/10 bg-charcoal/90 backdrop-blur">
+      <header className="hidden md:block sticky top-0 z-50 border-b border-white/10 bg-charcoal/90 backdrop-blur">
         <nav className="mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-4 md:px-8">
-          <p className="font-serifDisplay text-lg tracking-[0.25em] text-gold">A.K PORTFOLIO</p>
+          <p className="font-serifDisplay text-lg tracking-[0.25em] text-gold">A.K.</p>
           <ul className="flex items-center gap-4 md:gap-8">
             {links.map((link) => (
               <li key={link.href}>
@@ -42,12 +42,14 @@ export default function App() {
         {links.map((link, index) => (
           <a
             key={link.href}
-            className={`rounded-full px-3 py-2 font-technical text-[10px] uppercase tracking-[0.16em] transition ${
+            title={link.label}
+            aria-label={link.label}
+            className={`rounded-full px-3 py-2 transition ${
               index === 0 ? "text-gold" : "text-ink/65 hover:text-ink"
             }`}
             href={link.href}
           >
-            {link.label}
+            <span className="material-symbols-outlined text-lg">{link.icon}</span>
           </a>
         ))}
       </nav>
