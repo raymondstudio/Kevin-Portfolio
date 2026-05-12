@@ -4,11 +4,78 @@ import Hero from "./components/Hero";
 import Projects from "./components/Projects";
 
 const links = [
-  { href: "#home", label: "Home", icon: "home" },
-  { href: "#about", label: "About", icon: "person" },
-  { href: "#projects", label: "Projects", icon: "layers" },
-  { href: "#contact", label: "Contact", icon: "mail" }
+  { href: "#home", label: "Home", icon: HomeIcon },
+  { href: "#about", label: "About", icon: UserIcon },
+  { href: "#projects", label: "Projects", icon: ProjectsIcon },
+  { href: "#contact", label: "Contact", icon: MailIcon }
 ];
+
+function HomeIcon({ className }: { className?: string }) {
+  return (
+    <svg aria-hidden="true" className={className} viewBox="0 0 24 24" fill="none">
+      <path
+        d="M4 11.5L12 5l8 6.5V20a1 1 0 0 1-1 1h-4.5a.5.5 0 0 1-.5-.5V15a2 2 0 0 0-2-2H12a2 2 0 0 0-2 2v5.5a.5.5 0 0 1-.5.5H5a1 1 0 0 1-1-1v-8.5Z"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+function UserIcon({ className }: { className?: string }) {
+  return (
+    <svg aria-hidden="true" className={className} viewBox="0 0 24 24" fill="none">
+      <path
+        d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M4.5 20a7.5 7.5 0 0 1 15 0"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
+
+function ProjectsIcon({ className }: { className?: string }) {
+  return (
+    <svg aria-hidden="true" className={className} viewBox="0 0 24 24" fill="none">
+      <rect x="4" y="4" width="6" height="6" rx="1.2" stroke="currentColor" strokeWidth="1.6" />
+      <rect x="14" y="4" width="6" height="6" rx="1.2" stroke="currentColor" strokeWidth="1.6" />
+      <rect x="4" y="14" width="6" height="6" rx="1.2" stroke="currentColor" strokeWidth="1.6" />
+      <rect x="14" y="14" width="6" height="6" rx="1.2" stroke="currentColor" strokeWidth="1.6" />
+    </svg>
+  );
+}
+
+function MailIcon({ className }: { className?: string }) {
+  return (
+    <svg aria-hidden="true" className={className} viewBox="0 0 24 24" fill="none">
+      <path
+        d="M4 7.5A1.5 1.5 0 0 1 5.5 6h13A1.5 1.5 0 0 1 20 7.5v9A1.5 1.5 0 0 1 18.5 18h-13A1.5 1.5 0 0 1 4 16.5v-9Z"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="m5.5 7.5 6.5 5 6.5-5"
+        stroke="currentColor"
+        strokeWidth="1.6"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
 
 export default function App() {
   return (
@@ -20,10 +87,13 @@ export default function App() {
             {links.map((link) => (
               <li key={link.href}>
                 <a
-                  className="font-technical text-xs uppercase tracking-[0.18em] text-ink/75 transition hover:text-gold"
+                  className="flex items-center gap-2 rounded-full px-3 py-2 text-ink/75 transition hover:bg-white/5 hover:text-gold"
                   href={link.href}
                 >
-                  {link.label}
+                  <link.icon className="h-4 w-4" />
+                  <span className="sr-only">
+                    {link.label}
+                  </span>
                 </a>
               </li>
             ))}
@@ -44,12 +114,13 @@ export default function App() {
             key={link.href}
             title={link.label}
             aria-label={link.label}
-            className={`rounded-full px-3 py-2 transition ${
+            className={`rounded-full p-2 transition ${
               index === 0 ? "text-gold" : "text-ink/65 hover:text-ink"
             }`}
             href={link.href}
           >
-            <span className="material-symbols-outlined text-lg">{link.icon}</span>
+            <link.icon className="h-5 w-5" />
+            <span className="sr-only">{link.label}</span>
           </a>
         ))}
       </nav>
