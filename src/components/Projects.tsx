@@ -12,6 +12,18 @@ type Project = {
 
 const projects: Project[] = [
   {
+    id: "caskayd-content-creator-platform",
+    title: "Caskayd",
+    category: "System Architecture",
+    year: "2024.Q1",
+    description:
+      "A platform that streamlines influencer marketing by connecting brands with content creators through an end-to-end workflow.",
+    tags: ["Figma", "React Native", "React", "Node.js"],
+    image: "/assets/project-caskayd.png",
+    liveUrl: "https://caskayd.com/",
+    caseStudyUrl: "#Caskayd"
+  },
+  {
     id: "navigation-app",
     title: "Indoor Navigation App",
     category: "System Architecture",
