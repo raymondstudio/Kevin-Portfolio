@@ -90,7 +90,7 @@ export default function App() {
                   className="flex items-center gap-2 rounded-full px-3 py-2 text-ink/75 transition hover:bg-white/5 hover:text-gold"
                   href={link.href}
                 >
-                  <link.icon className="h-4 w-4" />
+                  <link.icon className="h-5 w-5" />
                   <span className="sr-only">
                     {link.label}
                   </span>
