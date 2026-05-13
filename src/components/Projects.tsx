@@ -31,8 +31,8 @@ const projects: Project[] = [
     description:
       "Built a fully functional and responsive Navigation App that helps university students locate and go any where on Campus.",
     tags: ["Figma", "React Native", "React"],
-    image: "/assets/project-nexus.png",
-    liveUrl: "https://example.com/navigation-app",
+    image: "/assets/project-navigation-app.png",
+    liveUrl: "https://www.figma.com/design/dQZFScJ5lBZTVgK3ANeAqx/NavApp?node-id=0-1&p=f",
     caseStudyUrl: "#navigation-app"
   },
   {
