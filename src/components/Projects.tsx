@@ -43,8 +43,8 @@ const projects: Project[] = [
     description:
       "Real-time symptoms diagnosis using powerful AI models to diagnose patient symptoms in seconds with over 90% accuracy.",
     tags: ["React", "Figma", "Python"],
-    image: "/assets/project-aether.png",
-    liveUrl: "https://example.com/medisphere",
+    image: "/assets/project-medisphere.png",
+    liveUrl: "https://www.figma.com/site/LWnjU8CqqlpGwSFXT9G27v/BridgeUpProto?node-id=28-843&t=7649uLsGktYuKdnq-1",
     caseStudyUrl: "#medisphere"
   },
   {
