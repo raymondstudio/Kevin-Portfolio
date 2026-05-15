@@ -82,13 +82,12 @@ export default function Projects() {
             >
               <img
                 alt={project.title}
-                className="absolute inset-0 h-full w-full object-cover opacity-35"
+                className="absolute right-0 top-0 h-full w-full object-cover object-right-top opacity-100 md:w-1/2"
                 src={project.image}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black via-black/85 to-black/40" />
 
               <div className="relative flex min-h-[25rem] flex-col justify-end gap-8 p-6 md:min-h-[32rem] md:flex-row md:items-end md:justify-between md:p-10">
-                <div className="max-w-3xl">
+                <div className="max-w-3xl md:w-1/2">
                   <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">
                     {String(index + 1).padStart(2, "0")} / {project.category} / {project.year}
                   </p>
