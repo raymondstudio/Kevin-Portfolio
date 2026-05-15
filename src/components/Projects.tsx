@@ -25,7 +25,7 @@ const projects: Project[] = [
   },
   {
     id: "navigation-app",
-    title: "Indoor Navigation App",
+    title: "Campus Navigation App",
     category: "System Architecture",
     year: "2024.Q1",
     description:
