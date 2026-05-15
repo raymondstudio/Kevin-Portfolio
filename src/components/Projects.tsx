@@ -128,13 +128,13 @@ export default function Projects() {
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="rounded border border-white/30 bg-white/10 px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] text-white transition hover:bg-white/20 hover:translate-y-[-2px] hover:scale-[1.01] z-20"
+                      className="rounded px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] bg-black/60 border border-white/20 text-white shadow-md transition hover:brightness-110 hover:scale-[1.01] focus:outline-none focus:ring-2 focus:ring-gold/50 z-20"
                       aria-label={`Open live version of ${project.title}`}
                     >
                       Live Sequence
                     </a>
                   ) : (
-                    <button className="rounded border border-white/30 px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] text-ink/85 transition hover:bg-white/5" disabled>
+                    <button className="rounded px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] bg-black/40 text-white" disabled>
                       Live Sequence
                     </button>
                   )}
