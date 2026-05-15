@@ -55,8 +55,8 @@ const projects: Project[] = [
     description:
       "An Electricity power maintenance and mangement application, made to observe and optimize tasks.",
     tags: ["React", "Figma", "Python"],
-    image: "/assets/project-aether.png",
-    liveUrl: "https://example.com/pulse-guard",
+    image: "/assets/project-power-pulse.png",
+    liveUrl: "https://www.figma.com/design/g0L9X5bGsc2l9Kh7DMyAo7/Pulse-Guard?node-id=0-1&t=FEinOIdAaAWwjSm9-1",
     caseStudyUrl: "#pulse-guard"
   }
 ];
