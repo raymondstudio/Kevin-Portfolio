@@ -87,19 +87,19 @@ export default function Projects() {
               />
 
               <div className="relative flex min-h-[25rem] flex-col justify-end gap-8 p-6 md:min-h-[32rem] md:flex-row md:items-end md:justify-between md:p-10">
-                <div className="max-w-3xl md:w-1/2">
+                <div className="max-w-3xl md:w-1/2 z-10 bg-black/65 md:bg-transparent p-6 md:p-0 rounded-lg md:rounded-none">
                   <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">
                     {String(index + 1).padStart(2, "0")} / {project.category} / {project.year}
                   </p>
-                  <h3 className="mt-3 font-serifDisplay text-3xl md:text-5xl">{project.title}</h3>
-                  <p className="mt-4 font-technical text-sm leading-relaxed text-ink/80 md:text-base">
+                  <h3 className="mt-3 font-serifDisplay text-3xl md:text-5xl text-white">{project.title}</h3>
+                  <p className="mt-4 font-technical text-sm leading-relaxed text-white/85 md:text-base">
                     {project.description}
                   </p>
 
                   <ul className="mt-6 flex flex-wrap gap-2">
                     {project.tags.map((tag) => (
                       <li
-                        className="rounded-full border border-gold/40 bg-black/35 px-3 py-1 font-technical text-[11px] uppercase tracking-[0.15em] text-ink/85"
+                        className="rounded-full border border-gold/40 bg-white/10 px-3 py-1 font-technical text-[11px] uppercase tracking-[0.15em] text-white/90"
                         key={tag}
                       >
                         {tag}
@@ -112,13 +112,13 @@ export default function Projects() {
                   {project.caseStudyUrl ? (
                     <a
                       href={project.caseStudyUrl}
-                      className="rounded border border-gold/70 px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] text-gold transition hover:bg-gold/10"
+                      className="rounded px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] text-black bg-gold shadow-sm transition hover:brightness-95 z-20"
                       aria-label={`View case study for ${project.title}`}
                     >
                       View Case Study
                     </a>
                   ) : (
-                    <button className="rounded border border-gold/70 px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] text-gold transition hover:bg-gold/10" disabled>
+                    <button className="rounded px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] text-black bg-gold shadow-sm" disabled>
                       View Case Study
                     </button>
                   )}
@@ -128,7 +128,7 @@ export default function Projects() {
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="rounded border border-white/30 px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] text-ink/85 transition hover:bg-white/5 hover:translate-y-[-2px] hover:scale-[1.01]"
+                      className="rounded border border-white/30 bg-white/10 px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] text-white transition hover:bg-white/20 hover:translate-y-[-2px] hover:scale-[1.01] z-20"
                       aria-label={`Open live version of ${project.title}`}
                     >
                       Live Sequence
