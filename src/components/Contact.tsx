@@ -14,7 +14,7 @@ export default function Contact() {
           <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">Contact</p>
           <h2 className="mt-4 font-serifDisplay text-4xl md:text-6xl">Let&apos;s build something reliable</h2>
           <p className="mt-5 max-w-2xl font-technical text-base leading-relaxed text-ink/80">
-            Reach out for automation architecture, cloud-ready systems, product design, and technical collaborations.
+            Contact me for automation architecture, cloud-ready systems, product design, and technical collaborations.
           </p>
 
           <div className="mt-10 grid gap-4 md:grid-cols-3">

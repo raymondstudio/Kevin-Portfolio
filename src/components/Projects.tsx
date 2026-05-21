@@ -18,9 +18,9 @@ const projects: Project[] = [
     role: "Systems Automation Engineer",
     period: "Apr 2026",
     description:
-      "Designed a decoupled, three-tier asynchronous automation system in n8n to replace manual monitoring and ingest high-velocity hardware telemetry into structured workflows.",
+      "I designed a decoupled, three-tier asynchronous automation system in n8n to replace manual monitoring and ingest high-velocity hardware telemetry into structured workflows.",
     outcome:
-      "Built sanitization, anomaly detection, and reporting workflows that route alerts through Twilio, WhatsApp, email, and monthly business intelligence summaries.",
+      "I built sanitization, anomaly detection, and reporting workflows that route alerts through Twilio, WhatsApp, email, and monthly business intelligence summaries.",
     tags: ["n8n", "PostgreSQL", "Docker", "Twilio", "WhatsApp", "SQL"],
     image: "/assets/project-power-pulse.png",
     label: "Architecture-first automation"
@@ -31,9 +31,9 @@ const projects: Project[] = [
     role: "Workflow Automation Engineer",
     period: "Feb 2026",
     description:
-      "Architected a decoupled lead ingestion pipeline in n8n that separated webhook capture from scheduled delivery to avoid notification bottlenecks during traffic spikes.",
+      "I architected a decoupled lead ingestion pipeline in n8n that separated webhook capture from scheduled delivery to avoid notification bottlenecks during traffic spikes.",
     outcome:
-      "Integrated Google Gemini, Google Sheets, and custom JavaScript branching to score urgency, track state changes, and deliver consolidated HTML digests through Gmail.",
+      "I integrated Google Gemini, Google Sheets, and custom JavaScript branching to score urgency, track state changes, and deliver consolidated HTML digests through Gmail.",
     tags: ["n8n", "Google Gemini", "Google Sheets", "Webhooks", "JavaScript", "Gmail"],
     image: "/assets/project-caskayd.png",
     label: "AI-assisted intake"
@@ -44,9 +44,9 @@ const projects: Project[] = [
     role: "Workflow Automation Engineer",
     period: "Feb 2026",
     description:
-      "Built a proactive intelligence layer that queries dormant relationship records and converts unstructured historical notes into actionable follow-up recommendations.",
+      "I built a proactive intelligence layer that queries dormant relationship records and converts unstructured historical notes into actionable follow-up recommendations.",
     outcome:
-      "Used schedule triggers, PostgreSQL, and compressed AI JSON outputs to route synthesized insights into a formatted SMTP daily digest without duplicate triggers.",
+      "I used schedule triggers, PostgreSQL, and compressed AI JSON outputs to route synthesized insights into a formatted SMTP daily digest without duplicate triggers.",
     tags: ["n8n", "PostgreSQL", "LLM Prompts", "SMTP", "JSON", "State Management"],
     image: "/assets/project-medisphere.png",
     label: "Decision support automation"
@@ -57,9 +57,9 @@ const projects: Project[] = [
     role: "Lead UI/UX Designer",
     period: "Nov 2025",
     description:
-      "Led the design strategy for a smart energy management system that connected occupancy sensors with a mission-control style dashboard for facility managers.",
+      "I led the design strategy for a smart energy management system that connected occupancy sensors with a mission-control style dashboard for facility managers.",
     outcome:
-      "Won 1st place by demonstrating a clear loop between physical hardware state, software response, and a highly functional operational interface.",
+      "I led the team to a 1st place win by demonstrating a clear loop between physical hardware state, software response, and a highly functional operational interface.",
     tags: ["Figma", "Information Architecture", "Prototyping", "Systems Thinking"],
     image: "/assets/project-navigation-app.png",
     label: "Award-winning product design"

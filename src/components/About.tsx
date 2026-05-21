@@ -14,9 +14,9 @@ const skillGroups = [
 ];
 
 const highlights = [
-  "Architectural-minded software engineering undergraduate focused on Cloud and Solutions Architecture.",
-  "Builds robust, asynchronous data pipelines and decoupled state systems with n8n, PostgreSQL, and Docker.",
-  "Uses award-winning UI/UX experience to translate complex infrastructure into clear product experiences."
+  "I focus on Cloud and Solutions Architecture, building resilient automation systems.",
+  "I build robust, asynchronous data pipelines and decoupled state systems with n8n, PostgreSQL, and Docker.",
+  "I use award-winning UI/UX practice to translate complex infrastructure into clear product experiences."
 ];
 
 export default function About() {
@@ -28,7 +28,7 @@ export default function About() {
             <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">About</p>
             <h2 className="mt-4 font-serifDisplay text-4xl md:text-6xl">Engineering with architecture in mind</h2>
             <p className="mt-6 max-w-xl font-technical text-base leading-relaxed text-ink/80">
-              Kelvin is a Software Engineering undergraduate in Lagos focused on cloud-aligned systems, resilient automation, and product thinking. He combines backend logic, workflow automation, and visual design to build systems that are both technically sound and easy to use.
+              I am a Software Engineering undergraduate in Lagos focused on cloud-aligned systems, resilient automation, and product thinking. I combine backend logic, workflow automation, and visual design to build systems that are both technically sound and easy to use.
             </p>
             <div className="mt-8 space-y-3 border-l border-white/15 pl-5">
               {highlights.map((item) => (

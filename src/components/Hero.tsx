@@ -21,7 +21,7 @@ export default function Hero() {
               <span className="text-[#D4AF37]">designed with intent.</span>
             </h1>
             <p className="mt-8 max-w-2xl border-l border-white/20 pl-5 font-technical text-base leading-relaxed text-ink/85 md:text-lg">
-              Architectural-minded Software Engineering undergraduate in Lagos building robust automation systems, asynchronous data pipelines, and intuitive interfaces that turn complex operations into usable business tools.
+              I am an architecture-minded Software Engineering undergraduate in Lagos. I design and build robust automation systems, asynchronous data pipelines, and intuitive interfaces that turn complex operations into usable business tools.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3 text-xs uppercase tracking-[0.18em] text-ink/75">
