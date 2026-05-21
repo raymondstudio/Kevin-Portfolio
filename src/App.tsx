@@ -82,7 +82,7 @@ export default function App() {
     <div className="bg-charcoal text-ink">
       <header className="hidden md:block sticky top-0 z-50 border-b border-white/10 bg-charcoal/90 backdrop-blur">
         <nav className="mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-4 md:px-8">
-          <p className="font-serifDisplay text-lg tracking-[0.25em] text-gold">A.K.</p>
+          <p className="font-serifDisplay text-lg tracking-[0.25em] text-gold">K.A.O.</p>
           <ul className="flex items-center gap-4 md:gap-8">
             {links.map((link) => (
               <li key={link.href}>

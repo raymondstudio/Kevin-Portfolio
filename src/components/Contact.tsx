@@ -1,9 +1,9 @@
-import { LinkedinLogo, FigmaLogo, GithubLogo, WhatsappLogo } from "@phosphor-icons/react";
+import { EnvelopeSimple, GlobeSimple, LinkedinLogo, Phone } from "@phosphor-icons/react";
 
 const channels = [
-  { label: "Email", value: "oryiman.adongo@pau.edu.ng", type: "email", link: "mailto:oryiman.adongo@pau.edu.ng" },
+  { label: "Email", value: "adongooryiman7@gmail.com", type: "email", link: "mailto:adongooryiman7@gmail.com" },
   { label: "Location", value: "Lagos, Nigeria", type: "location" },
-  { label: "Telephone", value: "+23490125694168", type: "phone", link: "tel:+23490125694168" }
+  { label: "Telephone", value: "+234 912 569 4168", type: "phone", link: "tel:+2349125694168" }
 ];
 
 export default function Contact() {
@@ -12,10 +12,9 @@ export default function Contact() {
       <div className="mx-auto w-full max-w-6xl px-5 py-20 md:px-8">
         <div className="overflow-hidden rounded-3xl border border-white/15 bg-white/[0.03] p-6 backdrop-blur-xl md:p-10">
           <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">Contact</p>
-          <h2 className="mt-4 font-serifDisplay text-4xl md:text-6xl">Initiate Inquiry</h2>
+          <h2 className="mt-4 font-serifDisplay text-4xl md:text-6xl">Let&apos;s build something reliable</h2>
           <p className="mt-5 max-w-2xl font-technical text-base leading-relaxed text-ink/80">
-            Reach out for automation architecture, platform modernization, and performance-focused
-            systems design engagements.
+            Reach out for automation architecture, cloud-ready systems, product design, and technical collaborations.
           </p>
 
           <div className="mt-10 grid gap-4 md:grid-cols-3">
@@ -29,7 +28,12 @@ export default function Contact() {
                 </p>
                 <p className="mt-3 font-technical text-base text-ink">
                   {channel.link ? (
-                    <a href={channel.link} className="hover:text-gold transition" target={channel.type === 'location' ? undefined : '_blank'} rel={channel.type === 'location' ? undefined : 'noopener noreferrer'}>
+                    <a
+                      href={channel.link}
+                      className="hover:text-gold transition"
+                      target={channel.type === "location" ? undefined : "_blank"}
+                      rel={channel.type === "location" ? undefined : "noopener noreferrer"}
+                    >
                       {channel.value}
                     </a>
                   ) : (
@@ -41,50 +45,56 @@ export default function Contact() {
           </div>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <a href="mailto:oryiman.adongo@pau.edu.ng"><button className="rounded border border-gold/80 px-5 py-3 font-technical text-xs uppercase tracking-[0.16em] text-gold transition hover:bg-gold/10">
-              Send Message
-            </button> </a>
-            <a href="./public/docs/Adongo-KelvinCV.docx" download="Adongo-KelvinCV.docx"><button className="rounded border border-white/30 px-5 py-3 font-technical text-xs uppercase tracking-[0.16em] text-ink/85 transition hover:bg-white/5">
+            <a
+              href="mailto:adongooryiman7@gmail.com"
+              className="rounded border border-gold/80 px-5 py-3 font-technical text-xs uppercase tracking-[0.16em] text-gold transition hover:bg-gold/10"
+            >
+              Send Email
+            </a>
+            <a
+              href="/docs/Adongo-KelvinCV.docx"
+              download="Adongo-KelvinCV.docx"
+              className="rounded border border-white/30 px-5 py-3 font-technical text-xs uppercase tracking-[0.16em] text-ink/85 transition hover:bg-white/5"
+            >
               Download CV
-            </button> </a>
-            <div className="ml-3 mt-2 flex items-center gap-4 social-links">
-              <a
-                href="https://www.linkedin.com/in/adongo-oryiman"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-                className="flex items-center gap-2 text-ink/80 hover:text-gold transition"
-              >
-                <LinkedinLogo size={20} />
-              </a>
-              <a
-                href="https://wa.me/23490125694168"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="WhatsApp"
-                className="flex items-center gap-2 text-ink/80 hover:text-gold transition"
-              >
-                <WhatsappLogo size={20} />
-              </a>
-              <a
-                href="https://www.figma.com/@yourprofile"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Figma"
-                className="flex items-center gap-2 text-ink/80 hover:text-gold transition"
-              >
-                <FigmaLogo size={20} />
-              </a>
-              <a
-                href="https://github.com/AdongoOryiman"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub"
-                className="flex items-center gap-2 text-ink/80 hover:text-gold transition"
-              >
-                <GithubLogo size={20} />
-              </a>
-            </div>
+            </a>
+          </div>
+
+          <div className="mt-8 flex flex-wrap items-center gap-4 border-t border-white/10 pt-6">
+            <a
+              href="https://www.linkedin.com/in/adongo-oryiman"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              className="flex items-center gap-2 rounded-full border border-white/10 bg-black/20 px-4 py-2 font-technical text-xs uppercase tracking-[0.16em] text-ink/80 transition hover:text-gold"
+            >
+              <LinkedinLogo size={18} />
+              LinkedIn
+            </a>
+            <a
+              href="https://foleo.me/KelvinAdongo"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Portfolio"
+              className="flex items-center gap-2 rounded-full border border-white/10 bg-black/20 px-4 py-2 font-technical text-xs uppercase tracking-[0.16em] text-ink/80 transition hover:text-gold"
+            >
+              <GlobeSimple size={18} />
+              Portfolio
+            </a>
+            <a
+              href="mailto:adongooryiman7@gmail.com"
+              className="flex items-center gap-2 rounded-full border border-white/10 bg-black/20 px-4 py-2 font-technical text-xs uppercase tracking-[0.16em] text-ink/80 transition hover:text-gold"
+            >
+              <EnvelopeSimple size={18} />
+              Email
+            </a>
+            <a
+              href="tel:+2349125694168"
+              className="flex items-center gap-2 rounded-full border border-white/10 bg-black/20 px-4 py-2 font-technical text-xs uppercase tracking-[0.16em] text-ink/80 transition hover:text-gold"
+            >
+              <Phone size={18} />
+              Call
+            </a>
           </div>
         </div>
       </div>

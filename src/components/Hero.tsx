@@ -12,33 +12,43 @@ export default function Hero() {
       </div>
 
       <div className="relative mx-auto flex min-h-[90vh] w-full max-w-6xl flex-col justify-center px-5 py-16 md:px-8">
-
         <div className="flex flex-col gap-10 md:flex-row md:items-end md:justify-between">
           <div className="max-w-3xl">
-            <h1 className="font-serifDisplay text-5xl leading-[1.05] md:text-7xl">
-              Adongo
+            <p className="font-technical text-xs uppercase tracking-[0.3em] text-gold">Kelvin Adongo Oryiman</p>
+            <h1 className="mt-4 font-serifDisplay text-5xl leading-[1.05] md:text-7xl">
+              Cloud-ready systems,
               <br />
-              <span className="text-[#D4AF37]">Kelvin</span>
+              <span className="text-[#D4AF37]">designed with intent.</span>
             </h1>
             <p className="mt-8 max-w-2xl border-l border-white/20 pl-5 font-technical text-base leading-relaxed text-ink/85 md:text-lg">
-              Designing scalable automation architectures and resilient digital infrastructure
-              as a Systems and Automation Engineer.
+              Architectural-minded Software Engineering undergraduate in Lagos building robust automation systems, asynchronous data pipelines, and intuitive interfaces that turn complex operations into usable business tools.
             </p>
+
+            <div className="mt-8 flex flex-wrap gap-3 text-xs uppercase tracking-[0.18em] text-ink/75">
+              <span className="rounded-full border border-white/10 bg-white/[0.04] px-4 py-2">Cloud &amp; Solutions Architecture</span>
+              <span className="rounded-full border border-white/10 bg-white/[0.04] px-4 py-2">n8n + PostgreSQL + Docker</span>
+              <span className="rounded-full border border-white/10 bg-white/[0.04] px-4 py-2">Award-winning UI/UX</span>
+            </div>
           </div>
 
           <div className="flex gap-3 md:flex-col">
-            <a href="./public/docs/Adongo-KelvinCV.docx" download="Adongo-KelvinCV.docx"><button className="rounded border border-gold/70 px-5 py-5 font-technical text-xs uppercase tracking-[0.18em] text-gold transition hover:bg-gold/10">
+            <a
+              href="/docs/Adongo-KelvinCV.docx"
+              download="Adongo-KelvinCV.docx"
+              className="rounded border border-gold/70 px-5 py-5 font-technical text-xs uppercase tracking-[0.18em] text-gold transition hover:bg-gold/10"
+            >
               Download CV
-            </button>
             </a>
-           <a href="#contact"><button className="rounded border border-white/30 px-7 py-5 font-technical text-xs uppercase tracking-[0.18em] text-ink/85 transition hover:bg-white/5">
-             Contact Me
-            </button>
+            <a
+              href="#contact"
+              className="rounded border border-white/30 px-7 py-5 font-technical text-xs uppercase tracking-[0.18em] text-ink/85 transition hover:bg-white/5"
+            >
+              Contact Me
             </a>
           </div>
         </div>
 
-        <article className="mt-10 flex max-w-md items-center justify-between gap-4 rounded-2xl border border-white/10 bg-black/30 px-4 py-3 backdrop-blur-sm md:mt-12">
+        <article className="mt-10 flex max-w-2xl flex-col gap-4 rounded-2xl border border-white/10 bg-black/30 px-4 py-3 backdrop-blur-sm md:mt-12 md:flex-row md:items-center md:justify-between">
           <div className="flex items-center gap-4">
             <div className="h-10 w-10 rounded-full bg-gradient-to-br from-gold/80 via-gold to-yellow-300 shadow-[0_6px_24px_rgba(242,202,80,0.18)] flex items-center justify-center">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-black">
@@ -47,13 +57,13 @@ export default function Hero() {
               </svg>
             </div>
             <div>
-              <p className="font-technical text-[10px] uppercase tracking-[0.18em] text-muted">Availability</p>
-              <p className="mt-1 font-technical text-lg text-ink">Open for collaboration</p>
+              <p className="font-technical text-[10px] uppercase tracking-[0.18em] text-muted">Focus</p>
+              <p className="mt-1 font-technical text-lg text-ink">Cloud, automation, and product interfaces</p>
             </div>
           </div>
           <div className="text-right">
-            <p className="font-technical text-[10px] uppercase tracking-[0.18em] text-muted">Updated</p>
-            <p className="mt-1 font-technical text-lg text-gold">2026</p>
+            <p className="font-technical text-[10px] uppercase tracking-[0.18em] text-muted">Location</p>
+            <p className="mt-1 font-technical text-lg text-gold">Lagos, Nigeria</p>
           </div>
         </article>
       </div>

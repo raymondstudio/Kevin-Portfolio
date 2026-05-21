@@ -1,37 +1,22 @@
-const principles = [
+const skillGroups = [
   {
-    title: "Design for Failure",
-    text: "Resilient systems are built with the assumption that components degrade. Redundancy is strategic insurance, not overhead."
+    title: "Software Engineering & Automation",
+    items: ["Python (OOP)", "JavaScript (OOP)", "n8n", "Webhooks", "API Integrations", "PostgreSQL", "Docker", "Git", "VS Code"]
   },
   {
-    title: "Complexity Hidden",
-    text: "Advanced engineering should expose simple interfaces while architecture absorbs cognitive load behind the scenes."
+    title: "AI & Logic Systems",
+    items: ["Google Gemini", "LLM Prompt Engineering", "Asynchronous Pipelines", "State Management", "Data Array Compression", "JSON Parsing"]
   },
   {
-    title: "Continuous Refinement",
-    text: "Architecture is a living system that improves through profiling, observability, and iterative optimization cycles."
+    title: "Design & UX",
+    items: ["Figma", "Auto-layout", "Variables", "Prototyping", "Information Architecture", "Visual Hierarchy", "A/B Testing", "User Journey Mapping"]
   }
 ];
 
-const timeline = [
-  {
-    title: "Principal Architect",
-    period: "2021 — Present",
-    description:
-      "Directing infrastructure strategy and zero-trust programs while driving distributed, fault-tolerant platform modernization."
-  },
-  {
-    title: "Senior Systems Engineer",
-    period: "2018 — 2021",
-    description:
-      "Delivered automated scaling pipelines that reduced downtime and migrated legacy monoliths to containerized environments."
-  },
-  {
-    title: "Infrastructure Specialist",
-    period: "2015 — 2018",
-    description:
-      "Built foundations in server provisioning, topology optimization, and disaster recovery governance."
-  }
+const highlights = [
+  "Architectural-minded software engineering undergraduate focused on Cloud and Solutions Architecture.",
+  "Builds robust, asynchronous data pipelines and decoupled state systems with n8n, PostgreSQL, and Docker.",
+  "Uses award-winning UI/UX experience to translate complex infrastructure into clear product experiences."
 ];
 
 export default function About() {
@@ -41,18 +26,21 @@ export default function About() {
         <div className="grid gap-8 md:grid-cols-2 md:items-center">
           <div>
             <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">About</p>
-            <h2 className="mt-4 font-serifDisplay text-4xl md:text-6xl">
-              Systems &amp; Automation Engineer
-            </h2>
+            <h2 className="mt-4 font-serifDisplay text-4xl md:text-6xl">Engineering with architecture in mind</h2>
             <p className="mt-6 max-w-xl font-technical text-base leading-relaxed text-ink/80">
-              I build automation systems that reduce operational friction, strengthen platform
-              reliability, and scale with business growth. My work blends architecture discipline,
-              clear documentation, and practical engineering execution.
+              Kelvin is a Software Engineering undergraduate in Lagos focused on cloud-aligned systems, resilient automation, and product thinking. He combines backend logic, workflow automation, and visual design to build systems that are both technically sound and easy to use.
             </p>
+            <div className="mt-8 space-y-3 border-l border-white/15 pl-5">
+              {highlights.map((item) => (
+                <p key={item} className="font-technical text-sm leading-relaxed text-ink/75">
+                  {item}
+                </p>
+              ))}
+            </div>
           </div>
           <div className="overflow-hidden rounded border border-white/15">
             <img
-              alt="Architectural rendering"
+              alt="Kelvin Adongo Oryiman"
               className="h-72 w-full object-cover md:h-80"
               src="/assets/about-visual.png"
             />
@@ -60,32 +48,46 @@ export default function About() {
         </div>
 
         <div className="grid gap-4 md:grid-cols-3">
-          {principles.map((item) => (
+          {skillGroups.map((group) => (
             <article
-              key={item.title}
+              key={group.title}
               className="rounded border border-white/15 bg-white/[0.03] p-6 backdrop-blur-sm"
             >
-              <h3 className="font-serifDisplay text-2xl">{item.title}</h3>
-              <p className="mt-4 font-technical text-sm leading-relaxed text-ink/80">{item.text}</p>
+              <h3 className="font-serifDisplay text-2xl">{group.title}</h3>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {group.items.map((item) => (
+                  <li
+                    key={item}
+                    className="rounded-full border border-white/15 bg-black/20 px-3 py-1 font-technical text-[11px] uppercase tracking-[0.14em] text-ink/80"
+                  >
+                    {item}
+                  </li>
+                ))}
+              </ul>
             </article>
           ))}
         </div>
 
         <div>
-          <h3 className="font-serifDisplay text-3xl">Professional Journey</h3>
-          <div className="mt-8 space-y-8 border-l border-white/20 pl-6 md:pl-10">
-            {timeline.map((item) => (
-              <article key={item.title} className="relative">
-                <span className="absolute -left-[31px] top-1 h-3 w-3 rounded-full border border-gold bg-charcoal md:-left-[43px]" />
-                <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">
-                  {item.period}
-                </p>
-                <h4 className="mt-2 font-serifDisplay text-2xl">{item.title}</h4>
-                <p className="mt-2 max-w-3xl font-technical text-sm leading-relaxed text-ink/75">
-                  {item.description}
-                </p>
-              </article>
-            ))}
+          <div className="grid gap-6 md:grid-cols-[1.2fr_0.8fr] md:items-start">
+            <article className="rounded-2xl border border-white/15 bg-black/25 p-6">
+              <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">Education</p>
+              <h3 className="mt-3 font-serifDisplay text-3xl">Bachelor of Engineering in Software Engineering</h3>
+              <p className="mt-4 font-technical text-sm leading-relaxed text-ink/80">
+                Pan-Atlantic University, Lagos, Nigeria. Expected graduation: 2028.
+              </p>
+              <p className="mt-4 font-technical text-sm leading-relaxed text-ink/75">
+                Current status: 200 Level. Relevant coursework includes Software Analysis &amp; Design, Database Management, Data Structures &amp; Algorithms, Operating Systems, Computer Architecture, and Mobile &amp; Web Development.
+              </p>
+            </article>
+
+            <article className="rounded-2xl border border-white/15 bg-white/[0.03] p-6">
+              <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">Positioning</p>
+              <h3 className="mt-3 font-serifDisplay text-3xl">Why this profile works</h3>
+              <p className="mt-4 font-technical text-sm leading-relaxed text-ink/75">
+                The portfolio should lead with systems architecture and automation, then use design work as proof that technical complexity can still land as clear, usable experiences.
+              </p>
+            </article>
           </div>
         </div>
       </div>

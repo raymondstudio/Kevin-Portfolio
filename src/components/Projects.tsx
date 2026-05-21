@@ -1,63 +1,68 @@
 type Project = {
   id: string;
   title: string;
-  category: string;
-  year: string;
+  role: string;
+  period: string;
   description: string;
+  outcome: string;
   tags: string[];
   image: string;
   liveUrl?: string;
-  caseStudyUrl?: string;
+  label?: string;
 };
 
 const projects: Project[] = [
   {
-    id: "caskayd-content-creator-platform",
-    title: "Caskayd",
-    category: "System Architecture",
-    year: "2024.Q1",
+    id: "smart-energy-iot-data-aggregator",
+    title: "Smart Energy IoT Data Aggregator",
+    role: "Systems Automation Engineer",
+    period: "Apr 2026",
     description:
-      "A platform that streamlines influencer marketing by connecting brands with content creators through an end-to-end workflow.",
-    tags: ["Figma", "React Native", "React", "Node.js"],
-    image: "/assets/project-caskayd.png",
-    liveUrl: "https://caskayd.com/",
-    caseStudyUrl: "#Caskayd"
-  },
-  {
-    id: "navigation-app",
-    title: "Campus Navigation App",
-    category: "System Architecture",
-    year: "2024.Q1",
-    description:
-      "Built a fully functional and responsive Navigation App that helps university students locate and go any where on Campus.",
-    tags: ["Figma", "React Native", "React"],
-    image: "/assets/project-navigation-app.png",
-    liveUrl: "https://www.figma.com/design/dQZFScJ5lBZTVgK3ANeAqx/NavApp?node-id=0-1&p=f",
-    caseStudyUrl: "#navigation-app"
-  },
-  {
-    id: "medisphere",
-    title: "Medisphere",
-    category: "Healthcare Platform",
-    year: "2025.Q4",
-    description:
-      "Real-time symptoms diagnosis using powerful AI models to diagnose patient symptoms in seconds with over 90% accuracy.",
-    tags: ["React", "Figma", "Python"],
-    image: "/assets/project-medisphere.png",
-    liveUrl: "https://www.figma.com/site/LWnjU8CqqlpGwSFXT9G27v/BridgeUpProto?node-id=28-843&t=7649uLsGktYuKdnq-1",
-    caseStudyUrl: "#medisphere"
-  },
-  {
-    id: "pulse-guard",
-    title: "Pulse Guard",
-    category: "Data Analytics",
-    year: "2026.Q4",
-    description:
-      "An Electricity power maintenance and mangement application, made to observe and optimize tasks.",
-    tags: ["React", "Figma", "Python"],
+      "Designed a decoupled, three-tier asynchronous automation system in n8n to replace manual monitoring and ingest high-velocity hardware telemetry into structured workflows.",
+    outcome:
+      "Built sanitization, anomaly detection, and reporting workflows that route alerts through Twilio, WhatsApp, email, and monthly business intelligence summaries.",
+    tags: ["n8n", "PostgreSQL", "Docker", "Twilio", "WhatsApp", "SQL"],
     image: "/assets/project-power-pulse.png",
-    liveUrl: "https://www.figma.com/design/g0L9X5bGsc2l9Kh7DMyAo7/Pulse-Guard?node-id=0-1&t=FEinOIdAaAWwjSm9-1",
-    caseStudyUrl: "#pulse-guard"
+    label: "Architecture-first automation"
+  },
+  {
+    id: "automated-client-onboarding-ai-intake",
+    title: "Automated Client Onboarding & AI Intake System",
+    role: "Workflow Automation Engineer",
+    period: "Feb 2026",
+    description:
+      "Architected a decoupled lead ingestion pipeline in n8n that separated webhook capture from scheduled delivery to avoid notification bottlenecks during traffic spikes.",
+    outcome:
+      "Integrated Google Gemini, Google Sheets, and custom JavaScript branching to score urgency, track state changes, and deliver consolidated HTML digests through Gmail.",
+    tags: ["n8n", "Google Gemini", "Google Sheets", "Webhooks", "JavaScript", "Gmail"],
+    image: "/assets/project-caskayd.png",
+    label: "AI-assisted intake"
+  },
+  {
+    id: "personal-crm-synthesis-engine",
+    title: "AI-Powered Personal CRM & Synthesis Engine",
+    role: "Workflow Automation Engineer",
+    period: "Feb 2026",
+    description:
+      "Built a proactive intelligence layer that queries dormant relationship records and converts unstructured historical notes into actionable follow-up recommendations.",
+    outcome:
+      "Used schedule triggers, PostgreSQL, and compressed AI JSON outputs to route synthesized insights into a formatted SMTP daily digest without duplicate triggers.",
+    tags: ["n8n", "PostgreSQL", "LLM Prompts", "SMTP", "JSON", "State Management"],
+    image: "/assets/project-medisphere.png",
+    label: "Decision support automation"
+  },
+  {
+    id: "campus-design-a-thon",
+    title: "Winner, Campus Design-a-thon",
+    role: "Lead UI/UX Designer",
+    period: "Nov 2025",
+    description:
+      "Led the design strategy for a smart energy management system that connected occupancy sensors with a mission-control style dashboard for facility managers.",
+    outcome:
+      "Won 1st place by demonstrating a clear loop between physical hardware state, software response, and a highly functional operational interface.",
+    tags: ["Figma", "Information Architecture", "Prototyping", "Systems Thinking"],
+    image: "/assets/project-navigation-app.png",
+    label: "Award-winning product design"
   }
 ];
 
@@ -67,9 +72,9 @@ export default function Projects() {
       <div className="mx-auto w-full max-w-6xl px-5 py-20 md:px-8">
         <div className="mb-12">
           <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">Projects</p>
-          <h2 className="mt-3 font-serifDisplay text-4xl md:text-6xl">Selected Projects</h2>
+          <h2 className="mt-3 font-serifDisplay text-4xl md:text-6xl">Selected Work</h2>
           <p className="mt-4 max-w-2xl font-technical text-sm leading-relaxed text-ink/75 md:text-base">
-            A unified presentation of functional projects I have built and designed over time.
+            The strongest evidence of my work, ordered to show architecture depth first and design execution as a supporting advantage.
           </p>
         </div>
 
@@ -87,13 +92,21 @@ export default function Projects() {
               />
 
               <div className="relative flex min-h-[25rem] flex-col justify-end gap-8 p-6 md:min-h-[32rem] md:flex-row md:items-end md:justify-between md:p-10">
-                <div className="max-w-3xl md:w-1/2 z-10 bg-black/65 md:bg-transparent p-6 md:p-0 rounded-lg md:rounded-none">
+                <div className="z-10 max-w-3xl rounded-lg bg-black/65 p-6 md:w-1/2 md:rounded-none md:bg-transparent md:p-0">
                   <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">
-                    {String(index + 1).padStart(2, "0")} / {project.category} / {project.year}
+                    {String(index + 1).padStart(2, "0")} / {project.role} / {project.period}
                   </p>
-                  <h3 className="mt-3 font-serifDisplay text-3xl md:text-5xl text-white">{project.title}</h3>
+                  <h3 className="mt-3 font-serifDisplay text-3xl text-white md:text-5xl">
+                    {project.title}
+                  </h3>
+                  <p className="mt-4 inline-flex rounded-full border border-gold/40 bg-white/10 px-3 py-1 font-technical text-[11px] uppercase tracking-[0.15em] text-white/90">
+                    {project.label}
+                  </p>
                   <p className="mt-4 font-technical text-sm leading-relaxed text-white/85 md:text-base">
                     {project.description}
+                  </p>
+                  <p className="mt-4 font-technical text-sm leading-relaxed text-white/75 md:text-base">
+                    {project.outcome}
                   </p>
 
                   <ul className="mt-6 flex flex-wrap gap-2">
@@ -106,38 +119,6 @@ export default function Projects() {
                       </li>
                     ))}
                   </ul>
-                </div>
-
-                <div className="flex flex-col gap-3 md:min-w-52">
-                  {project.caseStudyUrl ? (
-                    <a
-                      href={project.caseStudyUrl}
-                      className="rounded px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] text-black bg-gold shadow-sm transition hover:brightness-95 z-20"
-                      aria-label={`View case study for ${project.title}`}
-                    >
-                      View Case Study
-                    </a>
-                  ) : (
-                    <button className="rounded px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] text-black bg-gold shadow-sm" disabled>
-                      View Case Study
-                    </button>
-                  )}
-
-                  {project.liveUrl ? (
-                    <a
-                      href={project.liveUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="rounded px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] bg-black/60 border border-white/20 text-white shadow-md transition hover:brightness-110 hover:scale-[1.01] focus:outline-none focus:ring-2 focus:ring-gold/50 z-20"
-                      aria-label={`Open live version of ${project.title}`}
-                    >
-                      Live Sequence
-                    </a>
-                  ) : (
-                    <button className="rounded px-4 py-3 text-left font-technical text-xs uppercase tracking-[0.16em] bg-black/40 text-white" disabled>
-                      Live Sequence
-                    </button>
-                  )}
                 </div>
               </div>
             </article>
