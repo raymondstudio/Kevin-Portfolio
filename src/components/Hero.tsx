@@ -14,14 +14,14 @@ export default function Hero() {
       <div className="relative mx-auto flex min-h-[90vh] w-full max-w-6xl flex-col justify-center px-5 py-16 md:px-8">
         <div className="flex flex-col gap-10 md:flex-row md:items-end md:justify-between">
           <div className="max-w-3xl">
-            <p className="font-technical text-xs uppercase tracking-[0.3em] text-gold">Kelvin Adongo Oryiman</p>
+            <p className="font-technical text-xs uppercase tracking-[0.3em] text-gold">Systems & Automations Engineer</p>
             <h1 className="mt-4 font-serifDisplay text-5xl leading-[1.05] md:text-7xl">
-              Cloud-ready systems,
+              Adongo
               <br />
-              <span className="text-[#D4AF37]">designed with intent.</span>
+              <span className="text-[#D4AF37]">Kelvin.</span>
             </h1>
             <p className="mt-8 max-w-2xl border-l border-white/20 pl-5 font-technical text-base leading-relaxed text-ink/85 md:text-lg">
-              I am an architecture-minded Software Engineering undergraduate in Lagos. I design and build robust automation systems, asynchronous data pipelines, and intuitive interfaces that turn complex operations into usable business tools.
+              I am a Systems and Automations Engineer in Lagos. I design and build robust automation systems, asynchronous data pipelines, and intuitive interfaces that turn complex operations into usable business tools.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3 text-xs uppercase tracking-[0.18em] text-ink/75">

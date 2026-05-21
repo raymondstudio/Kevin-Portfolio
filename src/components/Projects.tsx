@@ -18,9 +18,9 @@ const projects: Project[] = [
     role: "Systems Automation Engineer",
     period: "Apr 2026",
     description:
-      "I designed a decoupled, three-tier asynchronous automation system in n8n to replace manual monitoring and ingest high-velocity hardware telemetry into structured workflows.",
+      "Designed a decoupled, three-tier asynchronous automation system in n8n to replace manual monitoring and ingest high-velocity hardware telemetry into structured workflows.",
     outcome:
-      "I built sanitization, anomaly detection, and reporting workflows that route alerts through Twilio, WhatsApp, email, and monthly business intelligence summaries.",
+      "Built sanitization, anomaly detection, and reporting workflows that route alerts through Twilio, WhatsApp, email, and monthly business intelligence summaries.",
     tags: ["n8n", "PostgreSQL", "Docker", "Twilio", "WhatsApp", "SQL"],
     image: "/assets/project-power-pulse.png",
     label: "Architecture-first automation"
@@ -31,7 +31,7 @@ const projects: Project[] = [
     role: "Workflow Automation Engineer",
     period: "Feb 2026",
     description:
-      "I architected a decoupled lead ingestion pipeline in n8n that separated webhook capture from scheduled delivery to avoid notification bottlenecks during traffic spikes.",
+      "Architected a decoupled lead ingestion pipeline in n8n that separated webhook capture from scheduled delivery to avoid notification bottlenecks during traffic spikes.",
     outcome:
       "I integrated Google Gemini, Google Sheets, and custom JavaScript branching to score urgency, track state changes, and deliver consolidated HTML digests through Gmail.",
     tags: ["n8n", "Google Gemini", "Google Sheets", "Webhooks", "JavaScript", "Gmail"],
@@ -44,9 +44,9 @@ const projects: Project[] = [
     role: "Workflow Automation Engineer",
     period: "Feb 2026",
     description:
-      "I built a proactive intelligence layer that queries dormant relationship records and converts unstructured historical notes into actionable follow-up recommendations.",
+      "Built a proactive intelligence layer that queries dormant relationship records and converts unstructured historical notes into actionable follow-up recommendations.",
     outcome:
-      "I used schedule triggers, PostgreSQL, and compressed AI JSON outputs to route synthesized insights into a formatted SMTP daily digest without duplicate triggers.",
+      "Used schedule triggers, PostgreSQL, and compressed AI JSON outputs to route synthesized insights into a formatted SMTP daily digest without duplicate triggers.",
     tags: ["n8n", "PostgreSQL", "LLM Prompts", "SMTP", "JSON", "State Management"],
     image: "/assets/project-medisphere.png",
     label: "Decision support automation"

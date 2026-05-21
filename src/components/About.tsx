@@ -28,7 +28,7 @@ export default function About() {
             <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">About</p>
             <h2 className="mt-4 font-serifDisplay text-4xl md:text-6xl">Engineering with architecture in mind</h2>
             <p className="mt-6 max-w-xl font-technical text-base leading-relaxed text-ink/80">
-              I am a Software Engineering undergraduate in Lagos focused on cloud-aligned systems, resilient automation, and product thinking. I combine backend logic, workflow automation, and visual design to build systems that are both technically sound and easy to use.
+              I am a Systems and Automations Engineer in Lagos focused on cloud-aligned systems, resilient automation, and product thinking. I combine backend logic, workflow automation, and visual design to build systems that are both technically sound and easy to use.
             </p>
             <div className="mt-8 space-y-3 border-l border-white/15 pl-5">
               {highlights.map((item) => (
