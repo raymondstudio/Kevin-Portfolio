@@ -46,7 +46,7 @@ export default function Contact() {
 
           <div className="mt-8 flex flex-wrap gap-3">
             <a
-              href="mailto:adongooryiman7@gmail.com"
+              href="mailto:oryiman.adongo@pau.edu.ng"
               className="rounded border border-gold/80 px-5 py-3 font-technical text-xs uppercase tracking-[0.16em] text-gold transition hover:bg-gold/10"
             >
               Send Email
@@ -72,7 +72,7 @@ export default function Contact() {
               LinkedIn
             </a>
             <a
-              href="https://foleo.me/KelvinAdongo"
+              href="https://kelvinadongo.vercel.app"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Portfolio"
@@ -82,7 +82,7 @@ export default function Contact() {
               Portfolio
             </a>
             <a
-              href="mailto:adongooryiman7@gmail.com"
+              href="mailto:oryiman.adongo@pau.edu.ng"
               className="flex items-center gap-2 rounded-full border border-white/10 bg-black/20 px-4 py-2 font-technical text-xs uppercase tracking-[0.16em] text-ink/80 transition hover:text-gold"
             >
               <EnvelopeSimple size={18} />

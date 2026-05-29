@@ -83,10 +83,29 @@ export default function About() {
 
             <article className="rounded-2xl border border-white/15 bg-white/[0.03] p-6">
               <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">Positioning</p>
-              <h3 className="mt-3 font-serifDisplay text-3xl">Why this profile works</h3>
-              <p className="mt-4 font-technical text-sm leading-relaxed text-ink/75">
-                The portfolio should lead with systems architecture and automation, then use design work as proof that technical complexity can still land as clear, usable experiences.
+              <h3 className="mt-3 font-serifDisplay text-3xl">Systems in motion</h3>
+              <p className="mt-4 max-w-md font-technical text-sm leading-relaxed text-ink/75">
+              Winner, Campus Design-a-thon | Smart Energy Management System | Lead UI/UX Designer
+Pan-Atlantic University | Nov 2025
               </p>
+              <div className="mt-6 overflow-hidden rounded-2xl border border-white/10 bg-black/30 shadow-[0_18px_50px_rgba(0,0,0,0.35)]">
+                <div className="relative aspect-[4/5] md:aspect-[5/6]">
+                  <img
+                    alt="Design a thon showcase"
+                    className="h-full w-full object-cover object-center transition duration-700 ease-out hover:scale-[1.03] hover:brightness-110"
+                    src="/assets/design-a-thon.png"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/25 to-transparent" />
+                  <div className="absolute inset-x-0 bottom-0 p-5">
+                    <p className="font-technical text-[10px] uppercase tracking-[0.22em] text-gold/90">
+                      Design A Thon
+                    </p>
+                    <p className="mt-2 max-w-xs font-serifDisplay text-xl leading-tight text-ink">
+                     Won 1st place with this Design-a-thon project.
+                    </p>
+                  </div>
+                </div>
+              </div>
             </article>
           </div>
         </div>
