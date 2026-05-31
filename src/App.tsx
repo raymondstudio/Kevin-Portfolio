@@ -1,7 +1,9 @@
+import { Link, Routes, Route, useLocation } from "react-router-dom";
 import About from "./components/About";
 import Contact from "./components/Contact";
 import Hero from "./components/Hero";
 import Projects from "./components/Projects";
+import ProjectDetail from "./pages/ProjectDetail";
 
 const links = [
   { href: "#home", label: "Home", icon: HomeIcon },
@@ -78,11 +80,16 @@ function MailIcon({ className }: { className?: string }) {
 }
 
 export default function App() {
-  return (
-    <div className="bg-charcoal text-ink">
+  const location = useLocation();
+  const isHomePage = location.pathname === "/";
+
+  const shell = (
+    <>
       <header className="hidden md:block sticky top-0 z-50 border-b border-white/10 bg-charcoal/90 backdrop-blur">
         <nav className="mx-auto flex w-full max-w-6xl items-center justify-between px-5 py-4 md:px-8">
-          <p className="font-serifDisplay text-lg tracking-[0.25em] text-gold">A.O.K.</p>
+          <Link className="font-serifDisplay text-lg tracking-[0.25em] text-gold" to="/">
+            A.O.K.
+          </Link>
           <ul className="flex items-center gap-4 md:gap-8">
             {links.map((link) => (
               <li key={link.href}>
@@ -91,9 +98,7 @@ export default function App() {
                   href={link.href}
                 >
                   <link.icon className="h-5 w-5" />
-                  <span className="sr-only">
-                    {link.label}
-                  </span>
+                  <span className="sr-only">{link.label}</span>
                 </a>
               </li>
             ))}
@@ -101,22 +106,13 @@ export default function App() {
         </nav>
       </header>
 
-      <main className="pb-28 md:pb-0">
-        <Hero />
-        <About />
-        <Projects />
-        <Contact />
-      </main>
-
       <nav className="fixed bottom-4 left-1/2 z-50 flex w-[90%] max-w-md -translate-x-1/2 items-center justify-between rounded-full border border-white/15 bg-black/45 px-6 py-3 backdrop-blur-2xl shadow-[0_10px_30px_rgba(0,0,0,0.45)] md:hidden">
         {links.map((link, index) => (
           <a
             key={link.href}
             title={link.label}
             aria-label={link.label}
-            className={`rounded-full p-2 transition ${
-              index === 0 ? "text-gold" : "text-ink/65 hover:text-ink"
-            }`}
+            className={`rounded-full p-2 transition ${index === 0 ? "text-gold" : "text-ink/65 hover:text-ink"}`}
             href={link.href}
           >
             <link.icon className="h-5 w-5" />
@@ -124,6 +120,28 @@ export default function App() {
           </a>
         ))}
       </nav>
+    </>
+  );
+
+  function HomePage() {
+    return (
+      <main className="pb-28 md:pb-0">
+        <Hero />
+        <About />
+        <Projects />
+        <Contact />
+      </main>
+    );
+  }
+
+  return (
+    <div className="bg-charcoal text-ink">
+      {isHomePage ? shell : null}
+
+      <Routes>
+        <Route element={<HomePage />} path="/" />
+        <Route element={<ProjectDetail />} path="/projects/:slug" />
+      </Routes>
     </div>
   );
 }

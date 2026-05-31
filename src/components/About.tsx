@@ -23,7 +23,7 @@ export default function About() {
   return (
     <section className="border-b border-white/10 bg-charcoal/95" id="about">
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-16 px-5 py-20 md:px-8">
-        <div className="grid gap-8 md:grid-cols-2 md:items-center">
+        <div className="grid gap-8 md:grid-cols-[1.02fr_0.98fr] md:items-center">
           <div>
             <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">About</p>
             <h2 className="mt-4 font-serifDisplay text-4xl md:text-6xl">Engineering with architecture in mind</h2>
@@ -38,10 +38,10 @@ export default function About() {
               ))}
             </div>
           </div>
-          <div className="overflow-hidden rounded border border-white/15">
+          <div className="overflow-hidden rounded-3xl border border-white/15 bg-black/20 shadow-[0_18px_50px_rgba(0,0,0,0.22)]">
             <img
               alt="Kelvin Adongo Oryiman"
-              className="h-72 w-full object-cover md:h-80"
+              className="aspect-[4/5] h-full w-full object-cover object-[50%_28%] md:aspect-[5/6] md:min-h-[26rem] md:object-center"
               src="/assets/about-visual.png"
             />
           </div>
@@ -85,14 +85,14 @@ export default function About() {
               <p className="font-technical text-xs uppercase tracking-[0.2em] text-gold">Positioning</p>
               <h3 className="mt-3 font-serifDisplay text-3xl">Systems in motion</h3>
               <p className="mt-4 max-w-md font-technical text-sm leading-relaxed text-ink/75">
-              Winner, Campus Design-a-thon | Smart Energy Management System | Lead UI/UX Designer
-Pan-Atlantic University | Nov 2025
+                Winner, Campus Design-a-thon | Smart Energy Management System | Lead UI/UX Designer
+                Pan-Atlantic University | Nov 2025
               </p>
               <div className="mt-6 overflow-hidden rounded-2xl border border-white/10 bg-black/30 shadow-[0_18px_50px_rgba(0,0,0,0.35)]">
                 <div className="relative aspect-[4/5] md:aspect-[5/6]">
                   <img
                     alt="Design a thon showcase"
-                    className="h-full w-full object-cover object-center transition duration-700 ease-out hover:scale-[1.03] hover:brightness-110"
+                    className="h-full w-full object-cover object-[50%_30%] transition duration-700 ease-out hover:scale-[1.03] hover:brightness-110 md:object-center"
                     src="/assets/design-a-thon.png"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-charcoal via-charcoal/25 to-transparent" />
