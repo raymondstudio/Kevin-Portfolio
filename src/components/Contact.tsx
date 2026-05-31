@@ -1,7 +1,7 @@
 import { EnvelopeSimple, GlobeSimple, LinkedinLogo, Phone } from "@phosphor-icons/react";
 
 const channels = [
-  { label: "Email", value: "adongooryiman7@gmail.com", type: "email", link: "mailto:adongooryiman7@gmail.com" },
+  { label: "Email", value: "oryiman.adongo@pau.edu.ng", type: "email", link: "mailto:oryiman.adongo@pau.edu.ng" },
   { label: "Location", value: "Lagos, Nigeria", type: "location" },
   { label: "Telephone", value: "+234 912 569 4168", type: "phone", link: "tel:+2349125694168" }
 ];
