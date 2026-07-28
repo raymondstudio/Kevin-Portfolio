@@ -155,7 +155,7 @@ export default function Contact() {
 
             <div className="flex items-center gap-2 text-ink/60 text-[11px]">
               <Sparkle size={14} className="text-gold animate-spin-slow" />
-              <span>HANDCRAFTED IN LAGOS FOR GLOBAL DEPLOYMENT</span>
+              <span>ADONGO KELVIN &copy; 2026</span>
             </div>
           </div>
         </div>
