@@ -75,7 +75,7 @@ export default function About() {
             <div className="relative overflow-hidden rounded-3xl border border-white/15 bg-black/80 shadow-luxe">
               <img
                 alt="Kelvin Adongo Oryiman - Systems & Automations Engineer"
-                className="aspect-[4/5] w-full object-cover object-[50%_25%] md:aspect-[16/14] md:object-center group-hover:scale-105 transition-transform duration-700"
+                className="aspect-[4/5] w-full object-cover object-[center_15%] md:aspect-[16/14] md:object-[center_15%] group-hover:scale-105 transition-transform duration-700"
                 src="/assets/about-visual.png"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-void via-void/30 to-transparent" />

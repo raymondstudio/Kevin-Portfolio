@@ -11,11 +11,11 @@ export default function Hero() {
       <div className="absolute inset-0 z-0">
         <img
           alt="Portrait of Adongo Kelvin - Senior Systems & Automations Engineer"
-          className="h-full w-full object-cover object-[50%_25%] opacity-[0.55] md:ml-auto md:w-[60%] md:object-[75%_20%] md:opacity-85 mix-blend-luminosity hover:mix-blend-normal transition-all duration-1000"
+          className="h-full w-full object-cover object-[center_15%] opacity-75 md:ml-auto md:w-[60%] md:object-[center_15%] md:opacity-100 transition-all duration-1000"
           src="/assets/adongo-kelvin.png"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-void via-void/85 to-void/30 md:from-void md:via-void/75 md:to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-t from-void via-void/30 to-void/60" />
+        <div className="absolute inset-0 bg-gradient-to-r from-void via-void/85 to-void/30 md:from-void md:via-void/70 md:to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-void via-void/40 to-transparent" />
       </div>
 
       <div className="relative z-10 mx-auto w-full max-w-7xl px-6 md:px-12 my-auto">
