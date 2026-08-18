@@ -12,136 +12,96 @@ export default function ProjectDetail() {
   }
 
   return (
-    <main className="bg-void min-h-screen pb-28 text-ink md:pb-16 relative overflow-hidden">
-      {/* Ambient lighting */}
-      <div className="absolute top-0 right-10 w-[500px] h-[500px] bg-gold/5 rounded-full blur-[150px] pointer-events-none" />
-      <div className="absolute top-1/2 left-0 w-[500px] h-[500px] bg-cyber-cyan/5 rounded-full blur-[150px] pointer-events-none" />
+    <main className="relative min-h-screen bg-void pb-24 text-ink">
+      <div className="grain-overlay" aria-hidden="true" />
 
-      {/* Top Header & Breadcrumb */}
-      <section className="border-b border-white/10 relative z-10 bg-charcoal/50 backdrop-blur-xl sticky top-0">
-        <div className="mx-auto max-w-7xl px-6 py-5 md:px-12 flex items-center justify-between">
+      {/* Sticky breadcrumb */}
+      <section className="sticky top-0 z-20 border-b hairline bg-void/85 backdrop-blur-md">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 md:px-12">
           <Link
-            className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.03] px-4 py-2 font-technical text-xs uppercase tracking-[0.18em] text-ink/80 transition hover:border-gold/50 hover:text-gold hover:bg-gold/5"
             to="/#projects"
+            className="link-underline inline-flex items-center gap-2 font-technical text-[11px] uppercase tracking-[0.18em] text-ink/80 hover:text-gold"
           >
-            <ArrowLeft size={16} />
-            <span>Back to Architecture Index</span>
+            <ArrowLeft size={15} />
+            <span>Back to Work</span>
           </Link>
-          
-          <div className="hidden sm:flex items-center gap-3">
-            <span className="flex h-2 w-2 rounded-full bg-cyber-emerald animate-pulse" />
-            <span className="font-technical text-xs uppercase tracking-[0.2em] text-muted">
-              SYSTEM SPECIFICATION // ACTIVE
+          <span className="hidden font-technical text-[10px] uppercase tracking-[0.2em] text-muted sm:block">
+            System Specification
+          </span>
+        </div>
+      </section>
+
+      {/* Hero */}
+      <section className="relative z-10 border-b hairline">
+        <div className="mx-auto grid max-w-7xl gap-12 px-6 py-16 md:grid-cols-[1fr_1.1fr] md:items-center md:px-12 md:py-24">
+          <div>
+            <span className="inline-flex items-center gap-2 border border-gold/40 px-3 py-1 font-technical text-[10px] uppercase tracking-[0.18em] text-gold">
+              <Cpu size={13} />
+              {project.label}
             </span>
+            <h1 className="mt-6 font-serifDisplay text-4xl font-medium leading-tight text-bone sm:text-5xl lg:text-6xl text-balance">
+              {project.title}
+            </h1>
+            <p className="mt-6 max-w-xl border-l border-gold/40 pl-5 font-technical text-sm leading-relaxed text-ink/85 md:text-base">
+              {project.summary}
+            </p>
+
+            <div className="mt-8 grid grid-cols-2 gap-px border hairline bg-[rgba(230,220,200,0.12)] sm:grid-cols-3">
+              <div className="bg-void px-5 py-4">
+                <span className="block font-technical text-[10px] uppercase tracking-[0.16em] text-muted">Role</span>
+                <span className="mt-1 block font-technical text-xs text-bone">{project.role}</span>
+              </div>
+              <div className="bg-void px-5 py-4">
+                <span className="block font-technical text-[10px] uppercase tracking-[0.16em] text-muted">Period</span>
+                <span className="mt-1 block font-technical text-xs text-gold">{project.period}</span>
+              </div>
+              <div className="bg-void px-5 py-4">
+                <span className="block font-technical text-[10px] uppercase tracking-[0.16em] text-muted">Status</span>
+                <span className="mt-1 block font-technical text-xs text-bone">Production Verified</span>
+              </div>
+            </div>
+          </div>
+
+          <div className="w-full">
+            <ProjectBanner slug={project.slug} title={project.title} compact={false} />
           </div>
         </div>
       </section>
 
-      {/* Hero Showcase Section */}
-      <section className="border-b border-white/10 relative z-10">
-        <div className="mx-auto max-w-7xl px-6 py-12 md:px-12 md:py-20">
-          <div className="grid gap-12 lg:grid-cols-[1fr_1.1fr] lg:items-center">
-            <div className="space-y-6">
-              <div className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-3.5 py-1 font-technical text-xs uppercase tracking-[0.2em] text-gold font-bold">
-                <Cpu size={14} />
-                <span>{project.label}</span>
-              </div>
-
-              <h1 className="font-serifDisplay text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-white">
-                {project.title}
-              </h1>
-
-              <p className="max-w-2xl font-technical text-base sm:text-lg leading-relaxed text-ink/85 border-l-2 border-gold/40 pl-5">
-                {project.summary}
-              </p>
-
-              <div className="flex flex-wrap gap-3 pt-4 border-t border-white/10">
-                <div className="rounded-2xl border border-white/10 bg-white/[0.03] px-5 py-3">
-                  <span className="font-technical text-[10px] text-muted uppercase tracking-widest block">ROLE</span>
-                  <span className="font-technical text-sm text-white font-semibold mt-0.5 block">{project.role}</span>
-                </div>
-                <div className="rounded-2xl border border-white/10 bg-white/[0.03] px-5 py-3">
-                  <span className="font-technical text-[10px] text-muted uppercase tracking-widest block">PERIOD</span>
-                  <span className="font-technical text-sm text-gold font-semibold mt-0.5 block">{project.period}</span>
-                </div>
-                <div className="rounded-2xl border border-white/10 bg-white/[0.03] px-5 py-3">
-                  <span className="font-technical text-[10px] text-muted uppercase tracking-widest block">STATUS</span>
-                  <span className="font-technical text-sm text-cyber-emerald font-semibold mt-0.5 flex items-center gap-1.5">
-                    <span className="h-2 w-2 rounded-full bg-cyber-emerald animate-pulse" />
-                    Production Verified
-                  </span>
-                </div>
-              </div>
-            </div>
-
-            {/* Interactive Architecture Schematic Showcase */}
-            <div className="w-full">
-              <ProjectBanner slug={project.slug} title={project.title} compact={false} />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Engineering Deep Dive Grid */}
-      <section className="mx-auto max-w-7xl px-6 py-16 md:px-12 relative z-10">
-        <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr]">
-          {/* Left Column: Challenge, Approach, Impact */}
-          <div className="space-y-8">
-            <article className="glass-card rounded-3xl p-6 sm:p-8 md:p-10 border border-white/10 space-y-8">
+      {/* Deep dive */}
+      <section className="relative z-10 mx-auto max-w-7xl px-6 py-16 md:px-12">
+        <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+          <div className="space-y-10">
+            <article className="panel space-y-8 p-7 md:p-10">
               <div>
-                <div className="flex items-center gap-2 font-technical text-xs uppercase tracking-[0.2em] text-gold font-bold mb-3">
-                  <span className="h-1.5 w-1.5 rounded-full bg-gold" />
-                  <span>01 // THE OPERATIONAL CHALLENGE</span>
-                </div>
-                <p className="font-technical text-base sm:text-lg leading-relaxed text-ink/90">
-                  {project.challenge}
-                </p>
+                <p className="mb-3 font-technical text-[11px] uppercase tracking-[0.2em] text-gold">The Operational Challenge</p>
+                <p className="font-technical text-sm leading-relaxed text-ink/90 md:text-base">{project.challenge}</p>
               </div>
-
-              <div className="border-t border-white/10 pt-8">
-                <div className="flex items-center gap-2 font-technical text-xs uppercase tracking-[0.2em] text-cyber-cyan font-bold mb-3">
-                  <span className="h-1.5 w-1.5 rounded-full bg-cyber-cyan" />
-                  <span>02 // SYSTEM ARCHITECTURE APPROACH</span>
-                </div>
-                <p className="font-technical text-base sm:text-lg leading-relaxed text-ink/90">
-                  {project.approach}
-                </p>
+              <div className="border-t hairline pt-8">
+                <p className="mb-3 font-technical text-[11px] uppercase tracking-[0.2em] text-gold">System Architecture Approach</p>
+                <p className="font-technical text-sm leading-relaxed text-ink/90 md:text-base">{project.approach}</p>
               </div>
-
-              <div className="border-t border-white/10 pt-8">
-                <div className="flex items-center gap-2 font-technical text-xs uppercase tracking-[0.2em] text-cyber-emerald font-bold mb-3">
-                  <span className="h-1.5 w-1.5 rounded-full bg-cyber-emerald" />
-                  <span>03 // BUSINESS MEASURABLE IMPACT</span>
-                </div>
-                <div className="bg-cyber-emerald/5 border border-cyber-emerald/20 p-5 rounded-2xl">
-                  <p className="font-technical text-base sm:text-lg leading-relaxed text-white font-semibold">
-                    {project.impact}
-                  </p>
-                </div>
+              <div className="border-t hairline pt-8">
+                <p className="mb-3 font-technical text-[11px] uppercase tracking-[0.2em] text-gold">Measurable Impact</p>
+                <p className="border-l border-gold/50 pl-5 font-serifDisplay text-lg font-medium leading-snug text-bone md:text-xl">
+                  {project.impact}
+                </p>
               </div>
             </article>
 
-            {/* Deep Technical Sections */}
-            <div className="grid gap-6">
-              {project.sections.map((section, idx) => (
-                <article key={section.title} className="glass-card rounded-3xl p-6 sm:p-8 border border-white/10">
-                  <div className="flex items-center justify-between mb-4 border-b border-white/10 pb-3">
-                    <h3 className="font-serifDisplay text-2xl font-bold text-white">
-                      {section.title}
-                    </h3>
-                    <span className="font-technical text-xs text-gold uppercase tracking-wider bg-gold/10 border border-gold/30 px-3 py-1 rounded-full">
-                      MOD 0{idx + 1}
-                    </span>
-                  </div>
-                  <p className="font-technical text-base leading-relaxed text-ink/80 mb-6">
-                    {section.body}
-                  </p>
+            <div className="space-y-6">
+              {project.sections.map((section) => (
+                <article key={section.title} className="panel p-7 md:p-8">
+                  <h3 className="border-b hairline pb-4 font-serifDisplay text-2xl font-medium text-bone">
+                    {section.title}
+                  </h3>
+                  <p className="mt-5 font-technical text-sm leading-relaxed text-ink/80">{section.body}</p>
                   {section.bullets ? (
-                    <ul className="grid sm:grid-cols-2 gap-3">
+                    <ul className="mt-6 grid gap-3 sm:grid-cols-2">
                       {section.bullets.map((bullet) => (
-                        <li key={bullet} className="flex items-start gap-2.5 bg-black/40 p-3.5 rounded-xl border border-white/5">
-                          <CheckCircle size={18} className="text-cyber-emerald shrink-0 mt-0.5" />
-                          <span className="font-technical text-xs leading-relaxed text-ink/90">{bullet}</span>
+                        <li key={bullet} className="flex items-start gap-2.5 border hairline p-4">
+                          <CheckCircle size={16} className="mt-0.5 shrink-0 text-gold" />
+                          <span className="font-technical text-xs leading-relaxed text-ink/85">{bullet}</span>
                         </li>
                       ))}
                     </ul>
@@ -151,63 +111,50 @@ export default function ProjectDetail() {
             </div>
           </div>
 
-          {/* Right Column: Stack & Metadata */}
-          <div className="space-y-8">
-            <article className="glass-card rounded-3xl p-6 sm:p-8 border border-white/10 sticky top-24">
-              <div className="flex items-center gap-2 font-technical text-xs uppercase tracking-[0.2em] text-gold font-bold mb-6 border-b border-white/10 pb-4">
-                <Cpu size={18} />
-                <span>DEPLOYED STACK &amp; PROTOCOLS</span>
-              </div>
+          {/* Sidebar */}
+          <div>
+            <article className="panel sticky top-24 p-7 md:p-8">
+              <p className="flex items-center gap-2 border-b hairline pb-4 font-technical text-[11px] uppercase tracking-[0.2em] text-gold">
+                <Cpu size={16} />
+                Deployed Stack &amp; Protocols
+              </p>
 
-              <div className="flex flex-wrap gap-2.5 mb-8">
+              <div className="mt-6 flex flex-wrap gap-2">
                 {project.stack.map((item) => (
                   <span
                     key={item}
-                    className="rounded-xl border border-white/15 bg-white/[0.04] px-4 py-2 font-technical text-xs uppercase tracking-[0.14em] text-white hover:border-gold/60 hover:bg-gold/10 hover:text-gold transition-all duration-300"
+                    className="border hairline px-3 py-1.5 font-technical text-[10px] uppercase tracking-[0.12em] text-ink/85 transition-colors hover:border-gold/60 hover:text-gold"
                   >
                     {item}
                   </span>
                 ))}
               </div>
 
-              <div className="space-y-4 pt-6 border-t border-white/10">
-                <p className="font-technical text-[10px] uppercase tracking-[0.2em] text-muted">
-                  SYSTEM TAGS
-                </p>
-                <div className="flex flex-wrap gap-2">
+              <div className="mt-8 border-t hairline pt-6">
+                <p className="font-technical text-[10px] uppercase tracking-[0.2em] text-muted">System Tags</p>
+                <div className="mt-4 flex flex-wrap gap-2">
                   {project.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="rounded-full border border-gold/30 bg-black/50 px-3 py-1 font-technical text-[11px] uppercase tracking-[0.15em] text-gold"
-                    >
+                    <span key={tag} className="font-technical text-[11px] uppercase tracking-[0.14em] text-gold">
                       #{tag}
                     </span>
                   ))}
                 </div>
               </div>
 
-              <div className="mt-8 pt-8 border-t border-white/10 space-y-4">
-                <div className="flex items-center gap-3 bg-black/50 p-4 rounded-2xl border border-white/10">
-                  <div className="h-10 w-10 rounded-full bg-cyber-emerald/10 border border-cyber-emerald/30 flex items-center justify-center shrink-0">
-                    <ShieldCheck size={20} className="text-cyber-emerald" />
-                  </div>
-                  <div>
-                    <p className="font-technical text-xs font-semibold text-white uppercase tracking-wider">
-                      Architecture Verified
-                    </p>
-                    <p className="font-technical text-[11px] text-ink/60">
-                      Decoupled, debuggable, resilient under load.
-                    </p>
-                  </div>
+              <div className="mt-8 flex items-start gap-3 border-t hairline pt-6">
+                <ShieldCheck size={20} className="mt-0.5 shrink-0 text-gold" />
+                <div>
+                  <p className="font-technical text-xs font-semibold uppercase tracking-wider text-bone">Architecture Verified</p>
+                  <p className="mt-1 font-technical text-[11px] text-ink/60">Decoupled, debuggable, resilient under load.</p>
                 </div>
-
-                <Link
-                  to="/#contact"
-                  className="w-full inline-flex items-center justify-center gap-2 rounded-2xl border border-gold bg-gold px-6 py-4 font-technical text-xs uppercase tracking-[0.2em] text-black font-bold transition-all duration-300 hover:bg-gold-light hover:shadow-glow"
-                >
-                  <span>Discuss Similar Systems</span>
-                </Link>
               </div>
+
+              <Link
+                to="/#contact"
+                className="mt-6 inline-flex w-full items-center justify-center gap-2 bg-gold px-6 py-4 font-technical text-[11px] font-bold uppercase tracking-[0.2em] text-void transition-colors hover:bg-gold-light"
+              >
+                Discuss Similar Systems
+              </Link>
             </article>
           </div>
         </div>

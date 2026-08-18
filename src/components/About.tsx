@@ -1,211 +1,158 @@
-import { CheckCircle, Cpu, GraduationCap, Sparkle, Trophy } from "@phosphor-icons/react";
+import { GraduationCap, Trophy } from "@phosphor-icons/react";
 import ProjectBanner from "./ProjectBanner";
 
 const skillGroups = [
   {
     title: "Software Engineering & Automation",
-    icon: Cpu,
-    color: "text-gold",
-    borderColor: "hover:border-gold/50",
-    items: ["Python (OOP)", "JavaScript (TypeScript)", "n8n Orchestration", "Webhooks & APIs", "PostgreSQL Storage", "Dockerized Services", "Git Control", "Asynchronous Systems"]
+    items: ["Python (OOP)", "TypeScript", "n8n Orchestration", "Webhooks & APIs", "PostgreSQL", "Docker", "Git", "Async Systems"]
   },
   {
     title: "AI & Logic Architecture",
-    icon: Sparkle,
-    color: "text-cyber-cyan",
-    borderColor: "hover:border-cyber-cyan/50",
-    items: ["Google Gemini 1.5 Pro", "LLM Prompt Engineering", "Decoupled Pipelines", "State Management", "JSON Compression", "Anomaly Detection", "Automated Routing"]
+    items: ["Gemini 1.5 Pro", "LLM Prompt Engineering", "Decoupled Pipelines", "State Management", "JSON Compression", "Anomaly Detection", "Automated Routing"]
   },
   {
     title: "Product Design & Operational UX",
-    icon: Trophy,
-    color: "text-cyber-emerald",
-    borderColor: "hover:border-cyber-emerald/50",
-    items: ["Figma Design Systems", "Auto-layout & Variables", "Rapid Prototyping", "Information Architecture", "Operational Command UIs", "Visual Hierarchy", "User Journey Mapping"]
+    items: ["Figma Systems", "Auto-layout & Variables", "Prototyping", "Information Architecture", "Command UIs", "Visual Hierarchy", "User Journeys"]
   }
 ];
 
 const highlights = [
-  "Focusing on Cloud and Solutions Architecture, building resilient automation infrastructures that scale.",
-  "Architecting asynchronous data pipelines and decoupled state systems with n8n, PostgreSQL, and Docker.",
-  "Leveraging award-winning UI/UX practices to translate complex backend infrastructure into clear operational interfaces."
+  "Cloud and solutions architecture — resilient automation infrastructure that scales.",
+  "Asynchronous data pipelines and decoupled state systems with n8n, PostgreSQL, and Docker.",
+  "Award-winning UI/UX practice that turns complex backends into clear operational interfaces."
 ];
 
 export default function About() {
   return (
-    <section className="bg-void py-24 md:py-32 border-b border-white/10 relative overflow-hidden" id="about">
-      {/* Ambient background glow */}
-      <div className="absolute top-1/3 right-10 w-96 h-96 bg-gold/5 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute bottom-10 left-10 w-96 h-96 bg-cyber-cyan/5 rounded-full blur-[140px] pointer-events-none" />
-
-      <div className="mx-auto w-full max-w-7xl px-6 md:px-12 relative z-10 space-y-24">
-        {/* Top About Intro Grid */}
-        <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
-          <div className="space-y-6">
-            <div className="flex items-center gap-2">
-              <span className="h-2 w-2 rounded-full bg-gold animate-pulse" />
-              <p className="font-technical text-xs uppercase tracking-[0.25em] text-gold">
-                ENGINEERING PHILOSOPHY &amp; BACKGROUND
-              </p>
-            </div>
-
-            <h2 className="font-serifDisplay text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white leading-tight">
-              Engineering with architecture in mind.
+    <section id="about" className="relative border-b hairline bg-void py-24 md:py-36">
+      <div className="mx-auto w-full max-w-7xl px-6 md:px-12">
+        {/* Narrative intro */}
+        <div className="grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
+          <div>
+            <h2 className="font-serifDisplay text-4xl font-medium leading-[1.05] tracking-tight text-bone sm:text-5xl md:text-6xl text-balance">
+              Engineering with <span className="italic text-gold">architecture</span> in mind.
             </h2>
 
-            <p className="font-technical text-base sm:text-lg leading-relaxed text-ink/85">
-              I am a Systems and Automations Engineer based in Lagos, focused on cloud-aligned architectures, resilient workflow automation, and product thinking. I bridge the gap between heavy backend logic and elegant visual execution to deliver systems that are both technically bulletproof and effortless to operate.
+            <p className="mt-8 max-w-xl font-technical text-sm leading-relaxed text-ink/85 md:text-base">
+              I am a Systems and Automations Engineer based in Lagos, focused on
+              cloud-aligned architectures, resilient workflow automation, and
+              product thinking. I bridge heavy backend logic and elegant visual
+              execution to deliver systems that are technically bulletproof and
+              effortless to operate.
             </p>
 
-            <div className="space-y-3.5 pt-2 border-l-2 border-gold/40 pl-5">
+            <ul className="mt-10 divide-y hairline border-y hairline">
               {highlights.map((item) => (
-                <div key={item} className="flex items-start gap-3">
-                  <CheckCircle size={18} className="text-gold shrink-0 mt-1" />
-                  <p className="font-technical text-sm sm:text-base leading-relaxed text-ink/90">
-                    {item}
-                  </p>
-                </div>
+                <li key={item} className="flex gap-5 py-5">
+                  <span className="font-serifDisplay text-lg italic text-gold shrink-0">—</span>
+                  <p className="font-technical text-sm leading-relaxed text-ink/80">{item}</p>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
 
-          {/* Right Visual Box */}
-          <div className="relative group">
-            <div className="absolute -inset-1 rounded-3xl bg-gradient-to-r from-gold/30 via-cyber-cyan/20 to-gold/30 opacity-75 blur-lg group-hover:opacity-100 transition duration-700" />
-            <div className="relative overflow-hidden rounded-3xl border border-white/15 bg-black/80 shadow-luxe">
+          {/* Portrait, editorial frame */}
+          <figure className="relative">
+            <div className="relative overflow-hidden border hairline">
               <img
-                alt="Kelvin Adongo Oryiman - Systems & Automations Engineer"
-                className="aspect-[4/5] w-full object-cover object-[center_15%] md:aspect-[16/14] md:object-[center_15%] group-hover:scale-105 transition-transform duration-700"
+                alt="Adongo Kelvin at work"
                 src="/assets/about-visual.png"
+                className="aspect-[4/5] w-full object-cover object-[center_15%] grayscale-[0.2] contrast-[1.05]"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-void via-void/30 to-transparent" />
-              <div className="absolute bottom-5 inset-x-5 flex items-center justify-between p-4 rounded-2xl bg-black/70 backdrop-blur-md border border-white/10">
-                <div>
-                  <p className="font-technical text-[10px] uppercase tracking-[0.2em] text-gold">LOCATION &amp; STATUS</p>
-                  <p className="font-serifDisplay text-base font-bold text-white mt-0.5">Lagos, Nigeria // Active</p>
-                </div>
-                <span className="flex h-3 w-3 rounded-full bg-cyber-emerald animate-pulse" />
-              </div>
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-void via-transparent to-transparent" />
             </div>
-          </div>
+            <figcaption className="mt-4 flex items-center justify-between font-technical text-[10px] uppercase tracking-[0.2em] text-muted">
+              <span>Lagos, Nigeria</span>
+              <span className="text-gold">Active</span>
+            </figcaption>
+          </figure>
         </div>
 
-        {/* Technical Capabilities Matrix */}
-        <div className="space-y-8">
-          <div className="text-center max-w-2xl mx-auto space-y-3">
-            <p className="font-technical text-xs uppercase tracking-[0.25em] text-gold font-semibold">
-              CORE TECHNICAL CAPABILITIES
-            </p>
-            <h3 className="font-serifDisplay text-3xl sm:text-4xl font-bold text-white">
+        {/* Capability matrix */}
+        <div className="mt-24 md:mt-32">
+          <div className="flex items-end justify-between border-b hairline pb-6">
+            <h3 className="font-serifDisplay text-3xl font-medium tracking-tight text-bone sm:text-4xl">
               The Architecture Stack
             </h3>
-            <p className="font-technical text-sm text-ink/75">
-              A comprehensive toolkit spanning backend orchestration, neural AI evaluation, and product design systems.
-            </p>
+            <span className="hidden font-technical text-[11px] uppercase tracking-[0.2em] text-muted sm:block">
+              Three disciplines
+            </span>
           </div>
 
-          <div className="grid gap-8 md:grid-cols-3">
-            {skillGroups.map((group) => {
-              const Icon = group.icon;
-              return (
-                <article
-                  key={group.title}
-                  className={`glass-card glass-card-hover rounded-3xl p-6 sm:p-8 border border-white/10 flex flex-col justify-between transition-all duration-300 ${group.borderColor}`}
-                >
-                  <div>
-                    <div className="flex items-center justify-between mb-6">
-                      <div className={`h-12 w-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center ${group.color}`}>
-                        <Icon size={24} />
-                      </div>
-                      <span className="font-technical text-[10px] uppercase tracking-widest text-muted bg-white/5 px-2.5 py-1 rounded-full">
-                        VERIFIED STACK
-                      </span>
-                    </div>
-                    <h4 className="font-serifDisplay text-xl sm:text-2xl font-bold text-white mb-4">
-                      {group.title}
-                    </h4>
-                  </div>
-
-                  <ul className="flex flex-wrap gap-2 pt-4 border-t border-white/10 mt-4">
-                    {group.items.map((item) => (
-                      <li
-                        key={item}
-                        className="rounded-xl border border-white/10 bg-black/40 px-3 py-1.5 font-technical text-[11px] uppercase tracking-[0.14em] text-ink/90"
-                      >
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                </article>
-              );
-            })}
+          <div className="grid gap-px border hairline bg-[rgba(230,220,200,0.12)] md:grid-cols-3">
+            {skillGroups.map((group) => (
+              <article key={group.title} className="bg-void p-7 md:p-8">
+                <h4 className="font-serifDisplay text-xl font-medium leading-snug text-bone">
+                  {group.title}
+                </h4>
+                <ul className="mt-6 flex flex-wrap gap-2">
+                  {group.items.map((item) => (
+                    <li
+                      key={item}
+                      className="border hairline px-3 py-1.5 font-technical text-[10px] uppercase tracking-[0.12em] text-ink/75 transition-colors hover:border-gold/50 hover:text-gold"
+                    >
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </article>
+            ))}
           </div>
         </div>
 
-        {/* Bottom Education & Design-a-thon Positioning Grid */}
-        <div className="grid gap-8 lg:grid-cols-12 items-stretch">
-          {/* Education Card */}
-          <article className="lg:col-span-5 glass-card rounded-3xl p-6 sm:p-8 md:p-10 border border-white/10 flex flex-col justify-between space-y-6">
-            <div className="space-y-4">
+        {/* Education + Award */}
+        <div className="mt-16 grid gap-6 lg:grid-cols-12">
+          <article className="panel flex flex-col justify-between p-8 md:p-10 lg:col-span-5">
+            <div>
               <div className="flex items-center justify-between">
-                <span className="font-technical text-xs uppercase tracking-[0.25em] text-gold font-bold flex items-center gap-2">
-                  <GraduationCap size={18} />
-                  <span>ACADEMIC FOUNDATION</span>
+                <span className="flex items-center gap-2 font-technical text-[11px] uppercase tracking-[0.2em] text-gold">
+                  <GraduationCap size={16} />
+                  Academic Foundation
                 </span>
-                <span className="font-technical text-xs bg-gold/10 text-gold border border-gold/30 px-3 py-1 rounded-full font-semibold">
-                  2028 EXPECTED
+                <span className="font-technical text-[10px] uppercase tracking-[0.16em] text-muted">
+                  2028 Expected
                 </span>
               </div>
-
-              <h3 className="font-serifDisplay text-2xl sm:text-3xl font-bold text-white leading-snug">
-                Bachelor of Engineering in Software Engineering
+              <h3 className="mt-6 font-serifDisplay text-2xl font-medium leading-snug text-bone md:text-3xl">
+                B.Eng, Software Engineering
               </h3>
-
-              <p className="font-technical text-sm text-gold font-semibold">
-                Pan-Atlantic University // Lagos, Nigeria
+              <p className="mt-2 font-technical text-xs uppercase tracking-[0.14em] text-gold">
+                Pan-Atlantic University // Lagos
               </p>
-
-              <p className="font-technical text-sm leading-relaxed text-ink/80 pt-2 border-t border-white/10">
-                Current standing: 200 Level. Intensive coursework focusing on Software Systems Analysis &amp; Design, Relational Database Management, Advanced Data Structures &amp; Algorithms, Operating Systems, Computer Architecture, and Cloud Systems Development.
+              <p className="mt-6 border-t hairline pt-6 font-technical text-sm leading-relaxed text-ink/75">
+                Currently 200 Level. Coursework in Software Systems Analysis &amp;
+                Design, Relational Databases, Advanced Data Structures &amp;
+                Algorithms, Operating Systems, Computer Architecture, and Cloud
+                Systems Development.
               </p>
             </div>
-
-            <div className="bg-black/50 p-4 rounded-2xl border border-white/5 flex items-center justify-between">
-              <span className="font-technical text-xs text-muted uppercase">STATUS</span>
-              <span className="font-technical text-xs text-cyber-emerald font-semibold flex items-center gap-1.5">
-                <span className="h-2 w-2 rounded-full bg-cyber-emerald animate-pulse" />
-                Active Engineering Student
-              </span>
-            </div>
+            <p className="mt-8 font-technical text-[11px] uppercase tracking-[0.18em] text-muted">
+              Active Engineering Student
+            </p>
           </article>
 
-          {/* Positioning / Design-a-thon Winner Card */}
-          <article className="lg:col-span-7 glass-card rounded-3xl p-6 sm:p-8 md:p-10 border border-gold/40 flex flex-col justify-between space-y-6 relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-80 h-80 bg-gold/10 rounded-full blur-[100px] pointer-events-none" />
-            
-            <div className="space-y-4 relative z-10">
-              <div className="flex items-center justify-between flex-wrap gap-2">
-                <span className="font-technical text-xs uppercase tracking-[0.25em] text-gold font-bold flex items-center gap-2">
-                  <Trophy size={18} className="text-gold animate-bounce" />
-                  <span>AWARD-WINNING PRODUCT DESIGN</span>
+          <article className="panel relative flex flex-col justify-between overflow-hidden border-gold/30 p-8 md:p-10 lg:col-span-7">
+            <div>
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="flex items-center gap-2 font-technical text-[11px] uppercase tracking-[0.2em] text-gold">
+                  <Trophy size={16} />
+                  Award-Winning Product Design
                 </span>
-                <span className="font-technical text-xs bg-cyber-emerald/20 text-cyber-emerald border border-cyber-emerald/40 px-3 py-1 rounded-full font-semibold">
-                  1ST PLACE WINNER // NOV 2025
+                <span className="border border-gold/40 px-3 py-1 font-technical text-[10px] uppercase tracking-[0.14em] text-gold">
+                  1st Place // Nov 2025
                 </span>
               </div>
-
-              <h3 className="font-serifDisplay text-2xl sm:text-3xl md:text-4xl font-bold text-white leading-tight">
+              <h3 className="mt-6 font-serifDisplay text-2xl font-medium leading-tight text-bone md:text-3xl">
                 Systems in Motion: Campus Design-a-thon
               </h3>
-
-              <p className="font-technical text-sm sm:text-base leading-relaxed text-ink/85">
-                Led the UI/UX design and architectural strategy for a Smart Energy Management System. Created an operational command surface for facility managers that translated hardware occupancy sensor signals into real-time grid efficiency controls.
+              <p className="mt-4 font-technical text-sm leading-relaxed text-ink/80">
+                Led the UI/UX and architectural strategy for a Smart Energy
+                Management System — an operational command surface translating
+                occupancy-sensor signals into real-time grid efficiency controls.
               </p>
             </div>
-
-            {/* Embed our high-tech interactive Design-a-thon schematic */}
-            <div className="relative z-10 pt-2">
-              <ProjectBanner slug="campus-design-a-thon" title="Winner, Campus Design-a-thon" compact={true} />
+            <div className="mt-8">
+              <ProjectBanner slug="campus-design-a-thon" title="Winner, Campus Design-a-thon" compact />
             </div>
           </article>
         </div>
