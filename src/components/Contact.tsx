@@ -1,164 +1,130 @@
-import { 
-  ArrowUpRight, 
-  EnvelopeSimple, 
-  GlobeSimple, 
-  LinkedinLogo, 
-  MapPin, 
-  Phone, 
-  Sparkle, 
-  TerminalWindow 
+import {
+  ArrowUpRight,
+  EnvelopeSimple,
+  LinkedinLogo,
+  GlobeSimple,
+  DownloadSimple
 } from "@phosphor-icons/react";
 
 const contactChannels = [
-  { 
-    label: "DIRECT EMAIL", 
-    value: "oryiman.adongo@pau.edu.ng", 
-    type: "email", 
+  {
+    label: "Direct Email",
+    value: "oryiman.adongo@pau.edu.ng",
     link: "mailto:oryiman.adongo@pau.edu.ng",
-    icon: EnvelopeSimple,
-    description: "Best for contract inquiries & architectural briefs" 
+    description: "Best for contract inquiries & architectural briefs"
   },
-  { 
-    label: "OPERATIONAL BASE", 
-    value: "Lagos, Nigeria // UTC+1", 
-    type: "location",
-    icon: MapPin,
-    description: "Available for remote global automation systems" 
+  {
+    label: "Operational Base",
+    value: "Lagos, Nigeria // UTC+1",
+    description: "Available for remote global automation systems"
   },
-  { 
-    label: "SECURE TELEPHONE", 
-    value: "+234 912 569 4168", 
-    type: "phone", 
+  {
+    label: "Secure Telephone",
+    value: "+234 912 569 4168",
     link: "tel:+2349125694168",
-    icon: Phone,
-    description: "Direct line for urgent engineering consultations" 
+    description: "Direct line for urgent engineering consultations"
   }
 ];
 
 export default function Contact() {
   return (
-    <section className="bg-void py-24 md:py-32 relative overflow-hidden border-b border-white/10" id="contact">
-      {/* Ambient background glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gold/5 rounded-full blur-[160px] pointer-events-none" />
-      <div className="absolute bottom-0 right-10 w-96 h-96 bg-cyber-cyan/5 rounded-full blur-[140px] pointer-events-none" />
-
-      <div className="mx-auto w-full max-w-7xl px-6 md:px-12 relative z-10">
-        <div className="glass-card rounded-3xl p-8 sm:p-12 md:p-16 border border-white/15 relative overflow-hidden">
-          {/* Subtle top spotlight border */}
-          <div className="absolute top-0 inset-x-0 h-[1px] bg-gradient-to-r from-transparent via-gold/50 to-transparent" />
-
-          <div className="max-w-3xl space-y-6">
-            <div className="flex items-center gap-2">
-              <span className="h-2 w-2 rounded-full bg-gold animate-pulse" />
-              <p className="font-technical text-xs uppercase tracking-[0.25em] text-gold font-bold">
-                INITIATE COLLABORATION
+    <section id="contact" className="relative bg-void pt-24 md:pt-36">
+      <div className="mx-auto w-full max-w-7xl px-6 md:px-12">
+        <div className="grid gap-12 border-b hairline pb-20 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
+          <div>
+            <div className="mb-8 flex items-center gap-4">
+              <span className="h-px w-10 rule-gold" />
+              <p className="font-technical text-[11px] uppercase tracking-[0.3em] text-gold">
+                Initiate Collaboration
               </p>
             </div>
-
-            <h2 className="font-serifDisplay text-4xl sm:text-6xl md:text-7xl font-bold text-white tracking-tight leading-tight">
-              Let&apos;s build something reliable.
+            <h2 className="font-serifDisplay text-5xl font-medium leading-[0.98] tracking-tight text-bone sm:text-6xl md:text-7xl text-balance">
+              Let&apos;s build something{" "}
+              <span className="italic text-gold">reliable</span>.
             </h2>
-
-            <p className="font-technical text-base sm:text-lg leading-relaxed text-ink/85 border-l-2 border-gold/40 pl-5">
-              Available for senior automation contracts, decoupled cloud pipeline engineering, asynchronous telemetry architecture, and high-velocity UI/UX design consultations.
+            <p className="mt-8 max-w-lg font-technical text-sm leading-relaxed text-ink/80 md:text-base">
+              Available for senior automation contracts, decoupled cloud pipeline
+              engineering, asynchronous telemetry architecture, and high-velocity
+              UI/UX design consultations.
             </p>
           </div>
 
-          {/* Contact Channels Grid */}
-          <div className="mt-12 md:mt-16 grid gap-6 md:grid-cols-3">
-            {contactChannels.map((channel) => {
-              const Icon = channel.icon;
-              return (
-                <article
-                  key={channel.label}
-                  className="rounded-2xl border border-white/10 bg-black/60 p-6 backdrop-blur-xl transition-all duration-300 hover:border-gold/50 hover:-translate-y-1 group flex flex-col justify-between"
-                >
-                  <div>
-                    <div className="flex items-center justify-between mb-4">
-                      <span className="font-technical text-[10px] uppercase tracking-[0.2em] text-muted">
-                        {channel.label}
-                      </span>
-                      <Icon size={20} className="text-gold group-hover:scale-110 transition-transform" />
-                    </div>
-                    
-                    <p className="font-technical text-sm sm:text-base text-white font-semibold break-all">
-                      {channel.link ? (
-                        <a
-                          href={channel.link}
-                          className="hover:text-gold transition-colors flex items-center gap-1.5"
-                          target={channel.type === "location" ? undefined : "_blank"}
-                          rel={channel.type === "location" ? undefined : "noopener noreferrer"}
-                        >
-                          <span>{channel.value}</span>
-                          <ArrowUpRight size={14} className="shrink-0 opacity-0 group-hover:opacity-100 transition-opacity" />
-                        </a>
-                      ) : (
-                        channel.value
-                      )}
-                    </p>
-                  </div>
-
-                  <p className="font-technical text-xs text-ink/60 mt-4 pt-4 border-t border-white/5">
-                    {channel.description}
-                  </p>
-                </article>
-              );
-            })}
-          </div>
-
-          {/* Magnetic Primary Action Buttons */}
-          <div className="mt-12 flex flex-wrap items-center gap-4 pt-8 border-t border-white/10">
+          <div className="flex flex-col gap-4 lg:items-end">
             <a
               href="mailto:oryiman.adongo@pau.edu.ng?subject=Automation%20Engineering%20Contract%20Inquiry"
-              className="inline-flex items-center justify-center gap-3 rounded-full border border-gold bg-gold px-8 py-4 font-technical text-xs uppercase tracking-[0.2em] text-black font-bold transition-all duration-300 hover:bg-gold-light hover:shadow-glow group"
+              className="group inline-flex items-center justify-center gap-3 bg-gold px-8 py-4 font-technical text-[11px] font-bold uppercase tracking-[0.22em] text-void transition-colors duration-300 hover:bg-gold-light"
             >
-              <EnvelopeSimple size={18} />
+              <EnvelopeSimple size={16} />
               <span>Send Direct Brief</span>
-              <ArrowUpRight size={16} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              <ArrowUpRight size={15} className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </a>
-
             <a
               href="/docs/Adongo-KelvinCV.docx"
               download="Adongo-KelvinCV.docx"
-              className="inline-flex items-center justify-center gap-3 rounded-full border border-white/25 bg-white/[0.03] px-8 py-4 font-technical text-xs uppercase tracking-[0.2em] text-ink/90 transition-all duration-300 hover:bg-white/10 hover:border-white/50 group"
+              className="group inline-flex items-center justify-center gap-3 border border-bone/25 px-8 py-4 font-technical text-[11px] uppercase tracking-[0.22em] text-ink/85 transition-colors duration-300 hover:border-gold/60 hover:text-gold"
             >
-              <TerminalWindow size={18} className="text-gold" />
-              <span>Download Engineering CV</span>
+              <DownloadSimple size={16} className="text-gold" />
+              <span>Download CV</span>
             </a>
           </div>
-
-          {/* Bottom Social & Professional Links */}
-          <div className="mt-12 flex flex-wrap items-center justify-between gap-6 pt-8 border-t border-white/10 font-technical text-xs">
-            <div className="flex flex-wrap items-center gap-3 sm:gap-4">
-              <span className="text-muted uppercase tracking-wider text-[11px]">VERIFIED NETWORK:</span>
-              <a
-                href="https://www.linkedin.com/in/adongo-oryiman"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-1.5 rounded-full border border-white/10 bg-black/40 px-4 py-2 text-ink/80 hover:border-gold/50 hover:text-gold transition-all"
-              >
-                <LinkedinLogo size={16} />
-                <span>LinkedIn</span>
-                <ArrowUpRight size={12} />
-              </a>
-              <a
-                href="https://kelvinadongo.vercel.app"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-1.5 rounded-full border border-white/10 bg-black/40 px-4 py-2 text-ink/80 hover:border-gold/50 hover:text-gold transition-all"
-              >
-                <GlobeSimple size={16} />
-                <span>Vercel Deploy</span>
-                <ArrowUpRight size={12} />
-              </a>
-            </div>
-
-            <div className="flex items-center gap-2 text-ink/60 text-[11px]">
-              <Sparkle size={14} className="text-gold animate-spin-slow" />
-              <span>ADONGO KELVIN &copy; 2026</span>
-            </div>
-          </div>
         </div>
+
+        {/* Contact channels */}
+        <div className="grid gap-px border-x border-b hairline bg-[rgba(230,220,200,0.12)] md:grid-cols-3">
+          {contactChannels.map((channel) => (
+            <article key={channel.label} className="group bg-void p-7 md:p-8">
+              <p className="font-technical text-[10px] uppercase tracking-[0.2em] text-muted">
+                {channel.label}
+              </p>
+              <p className="mt-4 font-serifDisplay text-lg font-medium text-bone">
+                {channel.link ? (
+                  <a
+                    href={channel.link}
+                    className="inline-flex items-center gap-1.5 transition-colors hover:text-gold"
+                  >
+                    <span className="break-all">{channel.value}</span>
+                    <ArrowUpRight size={14} className="shrink-0 opacity-0 transition-opacity group-hover:opacity-100" />
+                  </a>
+                ) : (
+                  channel.value
+                )}
+              </p>
+              <p className="mt-4 border-t hairline pt-4 font-technical text-xs leading-relaxed text-ink/55">
+                {channel.description}
+              </p>
+            </article>
+          ))}
+        </div>
+
+        {/* Footer */}
+        <footer className="flex flex-col items-start justify-between gap-6 py-10 md:flex-row md:items-center">
+          <div className="flex flex-wrap items-center gap-3">
+            <span className="font-technical text-[10px] uppercase tracking-[0.2em] text-muted">
+              Verified Network
+            </span>
+            <a
+              href="https://www.linkedin.com/in/adongo-oryiman"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 border hairline px-4 py-2 font-technical text-[10px] uppercase tracking-[0.16em] text-ink/75 transition-colors hover:border-gold/50 hover:text-gold"
+            >
+              <LinkedinLogo size={15} />
+              <span>LinkedIn</span>
+            </a>
+            <a
+              href="https://kelvinadongo.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 border hairline px-4 py-2 font-technical text-[10px] uppercase tracking-[0.16em] text-ink/75 transition-colors hover:border-gold/50 hover:text-gold"
+            >
+              <GlobeSimple size={15} />
+              <span>Live Deploy</span>
+            </a>
+          </div>
+          <p className="font-technical text-[10px] uppercase tracking-[0.2em] text-muted">
+            Adongo Kelvin &copy; 2026
+          </p>
+        </footer>
       </div>
     </section>
   );

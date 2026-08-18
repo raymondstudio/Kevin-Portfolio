@@ -266,7 +266,7 @@ export default function ProjectBanner({ slug, title, compact = false }: ProjectB
         {/* Top Header Bar */}
         <div className="relative z-10 flex items-center justify-between border-b border-white/10 pb-4">
           <div className="flex items-center gap-2.5">
-            <Trophy size={18} className="text-gold animate-bounce" />
+            <Trophy size={18} className="text-gold" />
             <span className="font-technical text-[11px] tracking-[0.2em] text-gold font-bold uppercase">
               1ST PLACE WINNER // SMART ENERGY COMMAND SURFACE
             </span>

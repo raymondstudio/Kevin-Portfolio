@@ -1,111 +1,85 @@
-import { ArrowDown, Cpu, DownloadSimple, ShieldCheck, Sparkle, TerminalWindow } from "@phosphor-icons/react";
+import { ArrowRight, ArrowDown } from "@phosphor-icons/react";
+
+const focus = ["n8n Orchestration", "PostgreSQL / Docker", "Operational UI/UX"];
 
 export default function Hero() {
   return (
-    <section className="relative isolate min-h-screen overflow-hidden bg-void pt-24 md:pt-32 pb-16 flex flex-col justify-center border-b border-white/10" id="home">
-      {/* Dynamic Ambient Background Lighting */}
-      <div className="absolute top-1/4 left-1/3 w-[600px] h-[600px] bg-gold/10 rounded-full blur-[160px] pointer-events-none animate-pulse-slow" />
-      <div className="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] bg-cyber-cyan/10 rounded-full blur-[140px] pointer-events-none" />
+    <section
+      id="home"
+      className="relative isolate min-h-[100dvh] overflow-hidden bg-void flex items-center border-b hairline"
+    >
+      <div className="mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-10 px-6 pb-16 pt-28 md:grid-cols-12 md:px-12 md:pt-24 lg:gap-6">
+        {/* Left: editorial masthead */}
+        <div className="md:col-span-7 lg:col-span-7 animate-fade-up">
+          <div className="mb-8 flex items-center gap-4">
+            <span className="h-px w-10 rule-gold" />
+            <p className="font-technical text-[11px] uppercase tracking-[0.3em] text-gold">
+              Systems &amp; Automations Engineer
+            </p>
+          </div>
 
-      {/* Background Portrait Blend */}
-      <div className="absolute inset-0 z-0">
-        <img
-          alt="Portrait of Adongo Kelvin - Senior Systems & Automations Engineer"
-          className="h-full w-full object-cover object-[center_15%] opacity-75 md:ml-auto md:w-[60%] md:object-[center_15%] md:opacity-100 transition-all duration-1000"
-          src="/assets/adongo-kelvin.png"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-void via-void/85 to-void/30 md:from-void md:via-void/70 md:to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-t from-void via-void/40 to-transparent" />
-      </div>
+          <h1 className="font-serifDisplay text-[clamp(3.2rem,11vw,8.5rem)] font-medium leading-[0.92] tracking-[-0.02em] text-bone text-balance">
+            Adongo
+            <br />
+            <span className="italic font-semibold text-gold pb-2">Kelvin</span>
+          </h1>
 
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-6 md:px-12 my-auto">
-        {/* Top Telemetry Beacon */}
-        <div className="inline-flex items-center gap-2.5 rounded-full border border-gold/40 bg-gold/10 px-4 py-1.5 backdrop-blur-md mb-8 shadow-glow">
-          <span className="flex h-2 w-2 rounded-full bg-gold animate-pulse" />
-          <span className="font-technical text-[11px] uppercase tracking-[0.22em] text-gold font-bold">
-            SYSTEMS &amp; AUTOMATIONS ARCHITECT // LAGOS, NG
-          </span>
+          <p className="mt-8 max-w-md font-technical text-sm leading-relaxed text-ink/80 md:text-base">
+            I architect decoupled automation engines and data pipelines that turn
+            noisy infrastructure into reliable, high-throughput systems.
+          </p>
+
+          <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center">
+            <a
+              href="#projects"
+              className="group inline-flex items-center justify-center gap-3 bg-gold px-8 py-4 font-technical text-[11px] font-bold uppercase tracking-[0.22em] text-void transition-colors duration-300 hover:bg-gold-light"
+            >
+              <span>View Selected Work</span>
+              <ArrowRight size={15} className="transition-transform duration-300 group-hover:translate-x-1" />
+            </a>
+            <a
+              href="/docs/Adongo-KelvinCV.docx"
+              download="Adongo-KelvinCV.docx"
+              className="group inline-flex items-center justify-center gap-3 border border-bone/25 px-8 py-4 font-technical text-[11px] uppercase tracking-[0.22em] text-ink/85 transition-colors duration-300 hover:border-gold/60 hover:text-gold"
+            >
+              <span>Download CV</span>
+              <ArrowDown size={15} className="text-gold transition-transform duration-300 group-hover:translate-y-0.5" />
+            </a>
+          </div>
+
+          <ul className="mt-14 flex flex-wrap items-center gap-x-6 gap-y-3 border-t hairline pt-6">
+            {focus.map((item) => (
+              <li
+                key={item}
+                className="font-technical text-[11px] uppercase tracking-[0.16em] text-muted"
+              >
+                {item}
+              </li>
+            ))}
+          </ul>
         </div>
 
-        <div className="grid lg:grid-cols-12 gap-12 items-end justify-between">
-          <div className="lg:col-span-8 space-y-8">
-            <h1 className="font-serifDisplay text-5xl sm:text-6xl md:text-8xl font-extrabold tracking-tight text-white leading-[1.02]">
-              Adongo <br />
-              <span className="text-gold bg-gradient-to-r from-gold via-yellow-200 to-gold bg-clip-text text-transparent">
-                Kelvin.
-              </span>
-            </h1>
-
-            <p className="max-w-2xl border-l-2 border-gold/50 pl-6 font-technical text-base sm:text-lg md:text-xl leading-relaxed text-ink/90">
-              I architect and deploy decoupled automation engines, asynchronous data pipelines, and operational product interfaces that transform noisy infrastructure into high-throughput business systems.
-            </p>
-
-            {/* Interactive Proof Chips */}
-            <div className="flex flex-wrap gap-2.5 pt-2">
-              <span className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/[0.04] px-4 py-2 font-technical text-xs uppercase tracking-[0.16em] text-ink/80 hover:border-gold/50 hover:text-gold transition-colors">
-                <Cpu size={16} className="text-gold" />
-                <span>n8n Orchestration</span>
-              </span>
-              <span className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/[0.04] px-4 py-2 font-technical text-xs uppercase tracking-[0.16em] text-ink/80 hover:border-cyber-cyan/50 hover:text-cyber-cyan transition-colors">
-                <TerminalWindow size={16} className="text-cyber-cyan" />
-                <span>PostgreSQL &amp; Docker</span>
-              </span>
-              <span className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/[0.04] px-4 py-2 font-technical text-xs uppercase tracking-[0.16em] text-ink/80 hover:border-cyber-emerald/50 hover:text-cyber-emerald transition-colors">
-                <ShieldCheck size={16} className="text-cyber-emerald" />
-                <span>Decoupled 3-Tier Architecture</span>
-              </span>
-              <span className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/[0.04] px-4 py-2 font-technical text-xs uppercase tracking-[0.16em] text-ink/80 hover:border-gold/50 hover:text-gold transition-colors">
-                <Sparkle size={16} className="text-gold" />
-                <span>Award-Winning UI/UX</span>
-              </span>
+        {/* Right: portrait, editorial frame, warm duotone, no blur orbs */}
+        <div className="md:col-span-5 lg:col-span-5">
+          <figure className="relative mx-auto max-w-sm md:ml-auto md:mr-0">
+            <div className="relative overflow-hidden border hairline">
+              <img
+                alt="Adongo Kelvin, Systems and Automations Engineer, standing in a gallery of West African artifacts"
+                src="/assets/adongo-kelvin.png"
+                className="aspect-[4/5] w-full object-cover object-[center_15%] grayscale-[0.15] contrast-[1.05]"
+              />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-void via-void/25 to-transparent" />
+              <div className="pointer-events-none absolute inset-0 mix-blend-soft-light bg-gold/10" />
             </div>
+            {/* corner tick marks */}
+            <span className="pointer-events-none absolute -left-2 -top-2 h-5 w-5 border-l border-t border-gold/70" />
+            <span className="pointer-events-none absolute -bottom-2 -right-2 h-5 w-5 border-b border-r border-gold/70" />
 
-            {/* Magnetic CTAs */}
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-4">
-              <a
-                href="#projects"
-                className="inline-flex items-center justify-center gap-3 rounded-full border border-gold bg-gold px-8 py-4 font-technical text-xs uppercase tracking-[0.2em] text-black font-bold transition-all duration-300 hover:bg-gold-light hover:shadow-glow group"
-              >
-                <span>Inspect Architecture</span>
-                <ArrowDown size={16} className="transition-transform group-hover:translate-y-1" />
-              </a>
-              <a
-                href="/docs/Adongo-KelvinCV.docx"
-                download="Adongo-KelvinCV.docx"
-                className="inline-flex items-center justify-center gap-3 rounded-full border border-white/25 bg-white/[0.03] px-7 py-4 font-technical text-xs uppercase tracking-[0.2em] text-ink/90 transition-all duration-300 hover:bg-white/10 hover:border-white/50 group"
-              >
-                <DownloadSimple size={16} className="text-gold transition-transform group-hover:-translate-y-0.5" />
-                <span>Download CV</span>
-              </a>
-            </div>
-          </div>
-
-          {/* Right Bottom Status Tile */}
-          <div className="lg:col-span-4 flex lg:justify-end">
-            <article className="w-full sm:max-w-sm rounded-3xl border border-white/15 bg-black/60 p-6 backdrop-blur-xl shadow-luxe space-y-4">
-              <div className="flex items-center justify-between border-b border-white/10 pb-3">
-                <div className="flex items-center gap-2 font-technical text-xs uppercase tracking-[0.2em] text-gold font-bold">
-                  <span className="h-2 w-2 rounded-full bg-cyber-emerald animate-pulse" />
-                  <span>OPERATIONAL FOCUS</span>
-                </div>
-                <span className="font-technical text-[10px] bg-white/10 px-2 py-0.5 rounded text-ink/70">2026</span>
-              </div>
-              <div>
-                <p className="font-serifDisplay text-lg font-bold text-white leading-snug">
-                  Cloud Systems, Resilient Automation &amp; Product Interfaces
-                </p>
-                <p className="font-technical text-xs text-ink/70 mt-2 leading-relaxed">
-                  Available for senior automation contracts, pipeline design, and high-velocity engineering consultations.
-                </p>
-              </div>
-              <div className="pt-2 flex items-center justify-between font-technical text-xs text-gold">
-                <span>BASE: LAGOS, NIGERIA</span>
-                <a href="#contact" className="hover:underline flex items-center gap-1">
-                  <span>Contact</span>
-                </a>
-              </div>
-            </article>
-          </div>
+            <figcaption className="mt-4 flex items-center justify-between font-technical text-[10px] uppercase tracking-[0.2em] text-muted">
+              <span>Lagos, Nigeria</span>
+              <span className="text-gold">UTC+1 / Active</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
