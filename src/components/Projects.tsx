@@ -73,7 +73,7 @@ export default function Projects() {
                       to={`/projects/${project.slug}`}
                       className="link-underline inline-flex w-fit items-center gap-2 font-technical text-[11px] font-bold uppercase tracking-[0.2em] text-gold hover:text-gold-light"
                     >
-                      <span>Inspect Architecture</span>
+                      <span>Inspect Project.</span>
                       <ArrowUpRight size={15} className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </Link>
                   </div>

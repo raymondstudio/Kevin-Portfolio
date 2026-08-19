@@ -8,7 +8,7 @@ const skillGroups = [
   },
   {
     title: "AI & Logic Architecture",
-    items: ["Gemini 1.5 Pro", "LLM Prompt Engineering", "Decoupled Pipelines", "State Management", "JSON Compression", "Anomaly Detection", "Automated Routing"]
+    items: ["Gemini API", "LLM Prompt Engineering", "Decoupled Pipelines", "State Management", "JSON Compression", "Anomaly Detection", "Automated Routing"]
   },
   {
     title: "Product Design & Operational UX",

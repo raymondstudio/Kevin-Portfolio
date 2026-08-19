@@ -14,7 +14,7 @@ const contactChannels = [
     description: "Best for contract inquiries & architectural briefs"
   },
   {
-    label: "Operational Base",
+    label: "Location & Timezone",
     value: "Lagos, Nigeria // UTC+1",
     description: "Available for remote global automation systems"
   },
@@ -22,7 +22,7 @@ const contactChannels = [
     label: "Secure Telephone",
     value: "+234 912 569 4168",
     link: "tel:+2349125694168",
-    description: "Direct line for urgent engineering consultations"
+    description: "Direct line for engineering consultations"
   }
 ];
 
@@ -43,9 +43,7 @@ export default function Contact() {
               <span className="italic text-gold">reliable</span>.
             </h2>
             <p className="mt-8 max-w-lg font-technical text-sm leading-relaxed text-ink/80 md:text-base">
-              Available for senior automation contracts, decoupled cloud pipeline
-              engineering, asynchronous telemetry architecture, and high-velocity
-              UI/UX design consultations.
+              Available for engineering contracts, UI/UX design consultations and more.
             </p>
           </div>
 

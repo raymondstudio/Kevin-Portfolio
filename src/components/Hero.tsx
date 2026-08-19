@@ -77,7 +77,7 @@ export default function Hero() {
 
             <figcaption className="mt-4 flex items-center justify-between font-technical text-[10px] uppercase tracking-[0.2em] text-muted">
               <span>Lagos, Nigeria</span>
-              <span className="text-gold">UTC+1 / Active</span>
+              <span className="text-gold"> Active</span>
             </figcaption>
           </figure>
         </div>
