@@ -4,6 +4,29 @@ export type ProjectDetailSection = {
   bullets?: string[];
 };
 
+export type ProjectImageMedia = {
+  type: "image";
+  src: string;
+  alt: string;
+  title: string;
+  caption: string;
+  width: number;
+  height: number;
+};
+
+export type ProjectVideoMedia = {
+  type: "video";
+  src: string;
+  poster: string;
+  alt: string;
+  title: string;
+  caption: string;
+  width: number;
+  height: number;
+};
+
+export type ProjectMedia = ProjectImageMedia | ProjectVideoMedia;
+
 export type Project = {
   id: string;
   slug: string;
@@ -21,6 +44,10 @@ export type Project = {
   impact: string;
   stack: string[];
   sections: ProjectDetailSection[];
+  gallery: {
+    intro: string;
+    media: ProjectMedia[];
+  };
 };
 
 export const projects: Project[] = [
@@ -35,7 +62,7 @@ export const projects: Project[] = [
     outcome:
       "I built sanitization, anomaly detection, and reporting workflows that route alerts through Twilio, WhatsApp, email, and monthly business intelligence summaries.",
     tags: ["n8n", "PostgreSQL", "Docker", "Twilio", "WhatsApp", "SQL"],
-    image: "/assets/project-power-pulse.png",
+    image: "/assets/SMart_Energy_IOT_data_aggregator.png",
     label: "Architecture-first automation",
     summary:
       "A resilient telemetry pipeline that turns noisy hardware events into clean operational signals for monitoring, escalation, and reporting.",
@@ -59,7 +86,21 @@ export const projects: Project[] = [
           "This reduced manual monitoring friction and gave the operator a repeatable way to understand device health from one place instead of switching between tools.",
         bullets: ["Lower cognitive overhead for monitoring", "More reliable downstream notifications", "Clearer monthly reporting for decision-making"]
       }
-    ]
+    ],
+    gallery: {
+      intro: "Telemetry, orchestration, and alerting surfaces from the build.",
+      media: [
+        {
+          type: "image",
+          src: "/assets/SMart_Energy_IOT_data_aggregator.png",
+          alt: "Smart Energy IoT data aggregator dashboard and workflow overview",
+          title: "System overview",
+          caption: "Telemetry aggregation, anomaly detection, and operational alerting in one system view.",
+          width: 1536,
+          height: 1024
+        }
+      ]
+    }
   },
   {
     id: "automated-client-onboarding-ai-intake",
@@ -72,7 +113,7 @@ export const projects: Project[] = [
     outcome:
       "I integrated Google Gemini, Google Sheets, and custom JavaScript branching to score urgency, track state changes, and deliver consolidated HTML digests through Gmail.",
     tags: ["n8n", "Google Gemini", "Google Sheets", "Webhooks", "JavaScript", "Gmail"],
-    image: "/assets/project-caskayd.png",
+    image: "/assets/Intelligent_Client_Onboarding.png",
     label: "AI-assisted intake",
     summary:
       "A client intake workflow that turns incoming requests into ranked, readable, and actionable intake records.",
@@ -96,7 +137,21 @@ export const projects: Project[] = [
           "The intake stream became easier to audit and much faster to act on because the information landed in a consistent format with clear urgency labels.",
         bullets: ["Faster triage", "Better accountability", "Cleaner handoff to the next stage of work"]
       }
-    ]
+    ],
+    gallery: {
+      intro: "The intake surface behind capture, scoring, and follow-up delivery.",
+      media: [
+        {
+          type: "image",
+          src: "/assets/Intelligent_Client_Onboarding.png",
+          alt: "Automated client onboarding and AI intake system interface",
+          title: "AI intake system",
+          caption: "Webhook capture, urgency scoring, state tracking, and consolidated delivery.",
+          width: 1536,
+          height: 1024
+        }
+      ]
+    }
   },
   {
     id: "personal-crm-synthesis-engine",
@@ -109,7 +164,7 @@ export const projects: Project[] = [
     outcome:
       "I used schedule triggers, PostgreSQL, and compressed AI JSON outputs to route synthesized insights into a formatted SMTP daily digest without duplicate triggers.",
     tags: ["n8n", "PostgreSQL", "LLM Prompts", "SMTP", "JSON", "State Management"],
-    image: "/assets/project-medisphere.png",
+    image: "/assets/AI_POWERED_CRM_SYNTHESIS_ENGINE.png",
     label: "Decision support automation",
     summary:
       "A personal CRM engine that surfaces dormant context and turns old notes into structured follow-up opportunities.",
@@ -133,7 +188,21 @@ export const projects: Project[] = [
           "It transforms passive notes into a working system for follow-up planning, which is the difference between storing information and actually using it.",
         bullets: ["Actionable daily digest", "Lower manual recall burden", "Cleaner relationship prioritization"]
       }
-    ]
+    ],
+    gallery: {
+      intro: "A closer look at the synthesis layer that turns dormant records into action.",
+      media: [
+        {
+          type: "image",
+          src: "/assets/AI_POWERED_CRM_SYNTHESIS_ENGINE.png",
+          alt: "AI-powered personal CRM synthesis engine interface and workflow",
+          title: "Synthesis engine",
+          caption: "Structured relationship context compressed into a readable daily action digest.",
+          width: 1536,
+          height: 1024
+        }
+      ]
+    }
   },
   {
     id: "campus-design-a-thon",
@@ -146,7 +215,7 @@ export const projects: Project[] = [
     outcome:
       "I led the team to a 1st place win by demonstrating a clear loop between physical hardware state, software response, and a highly functional operational interface.",
     tags: ["Figma", "Information Architecture", "Prototyping", "Systems Thinking"],
-    image: "/assets/project-navigation-app.png",
+    image: "/assets/winner_designathon.png",
     label: "Award-winning product design",
     summary:
       "A competition project that translated building intelligence into an operational interface for facility teams.",
@@ -170,7 +239,21 @@ export const projects: Project[] = [
           "The final concept was convincing enough to win the competition and showed that I can handle product design with the same systems mindset I use in automation work.",
         bullets: ["1st place outcome", "Clear facility-manager workflow", "Balanced technical and visual execution"]
       }
-    ]
+    ],
+    gallery: {
+      intro: "The command surface and information hierarchy behind the winning concept.",
+      media: [
+        {
+          type: "image",
+          src: "/assets/winner_designathon.png",
+          alt: "Winner Campus Design-a-thon smart energy command center interface",
+          title: "Campus command center",
+          caption: "A mission-control interface connecting occupancy signals, energy state, and facility action.",
+          width: 1536,
+          height: 1024
+        }
+      ]
+    }
   }
 ];
 

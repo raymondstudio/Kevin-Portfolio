@@ -2,6 +2,7 @@ import { ArrowLeft, CheckCircle, Cpu, ShieldCheck } from "@phosphor-icons/react"
 import { Link, Navigate, useParams } from "react-router-dom";
 import { getProjectBySlug } from "../data/projects";
 import ProjectBanner from "../components/ProjectBanner";
+import ProjectGallery from "../components/ProjectGallery";
 
 export default function ProjectDetail() {
   const { slug } = useParams();
@@ -159,6 +160,14 @@ export default function ProjectDetail() {
           </div>
         </div>
       </section>
+
+      <div className="relative z-10">
+        <ProjectGallery
+          title={project.title}
+          intro={project.gallery.intro}
+          media={project.gallery.media}
+        />
+      </div>
     </main>
   );
 }
