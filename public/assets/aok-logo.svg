@@ -1,0 +1,14 @@
+<svg width="920" height="220" viewBox="0 0 920 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">AOK - Adongo Oryiman Kelvin</title>
+  <desc id="logo-desc">AOK, Adongo Oryiman Kelvin, Systems and Automation Engineer.</desc>
+  <rect width="920" height="220" fill="#0A0806"/>
+  <rect x="18" y="18" width="184" height="184" stroke="#C7A44A" stroke-width="2"/>
+  <path d="M44 169L91 52H119L166 169H139L129 143H81L71 169H44ZM88 121H122L105 76L88 121Z" fill="#F4EFE4"/>
+  <path d="M126 52H151L174 83L151 114H126L149 83L126 52Z" fill="#C7A44A"/>
+  <path d="M126 107H151L174 138L151 169H126L149 138L126 107Z" fill="#C7A44A"/>
+  <path d="M219 49V171" stroke="#C7A44A" stroke-width="2"/>
+  <text x="258" y="105" fill="#F4EFE4" font-family="Georgia, 'Times New Roman', serif" font-size="48" letter-spacing="3">ADONGO ORYIMAN KELVIN</text>
+  <text x="261" y="148" fill="#C7A44A" font-family="'Courier New', monospace" font-size="18" letter-spacing="4">SYSTEMS AND AUTOMATION ENGINEER</text>
+  <path d="M261 174H854" stroke="#F4EFE4" stroke-opacity="0.22"/>
+  <circle cx="842" cy="148" r="4" fill="#C7A44A"/>
+</svg>

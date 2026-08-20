@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>AOK logo</title>
+  <rect width="64" height="64" rx="2" fill="#0A0806"/>
+  <rect x="3" y="3" width="58" height="58" stroke="#C7A44A" stroke-width="2"/>
+  <path d="M10 51L24 14H32L46 51H38L35 42H21L18 51H10ZM23 35H33L28 21L23 35Z" fill="#F4EFE4"/>
+  <path d="M35 14H43L51 24L43 34H35L43 24L35 14Z" fill="#C7A44A"/>
+  <path d="M35 30H43L51 40L43 51H35L43 40L35 30Z" fill="#C7A44A"/>
+</svg>
