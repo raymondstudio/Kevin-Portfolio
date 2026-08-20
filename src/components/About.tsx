@@ -1,5 +1,5 @@
 import { GraduationCap, Trophy } from "@phosphor-icons/react";
-import ProjectBanner from "./ProjectBanner";
+import ProjectCover from "./ProjectCover";
 
 const skillGroups = [
   {
@@ -152,7 +152,12 @@ export default function About() {
               </p>
             </div>
             <div className="mt-8">
-              <ProjectBanner slug="campus-design-a-thon" title="Winner, Campus Design-a-thon" compact />
+              <ProjectCover
+                src="/assets/winner_designathon.png"
+                alt="Winner Campus Design-a-thon smart energy command center project cover artwork"
+                title="Winner, Campus Design-a-thon"
+                compact
+              />
             </div>
           </article>
         </div>

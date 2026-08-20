@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "@phosphor-icons/react";
 import { projects } from "../data/projects";
-import ProjectBanner from "./ProjectBanner";
+import ProjectCover from "./ProjectCover";
 
 export default function Projects() {
   return (
@@ -79,9 +79,14 @@ export default function Projects() {
                   </div>
                 </div>
 
-                {/* Right: interactive architecture schematic */}
+                {/* Right: supplied project cover */}
                 <div className="lg:col-span-6">
-                  <ProjectBanner slug={project.slug} title={project.title} compact />
+                  <ProjectCover
+                    src={project.image}
+                    alt={`${project.title} project cover artwork`}
+                    title={project.title}
+                    compact
+                  />
                 </div>
               </div>
             </article>

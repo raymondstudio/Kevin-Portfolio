@@ -1,7 +1,7 @@
 import { ArrowLeft, CheckCircle, Cpu, ShieldCheck } from "@phosphor-icons/react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { getProjectBySlug } from "../data/projects";
-import ProjectBanner from "../components/ProjectBanner";
+import ProjectCover from "../components/ProjectCover";
 import ProjectGallery from "../components/ProjectGallery";
 
 export default function ProjectDetail() {
@@ -64,7 +64,11 @@ export default function ProjectDetail() {
           </div>
 
           <div className="w-full">
-            <ProjectBanner slug={project.slug} title={project.title} compact={false} />
+            <ProjectCover
+              src={project.image}
+              alt={`${project.title} project cover artwork`}
+              title={project.title}
+            />
           </div>
         </div>
       </section>
