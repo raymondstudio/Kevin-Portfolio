@@ -56,7 +56,7 @@ export default function About() {
             <div className="relative overflow-hidden border hairline">
               <img
                 alt="Adongo Kelvin at work"
-                src="/assets/about-visual.png"
+                src="/assets/building_systems_at_night.png"
                 className="aspect-[4/5] w-full object-cover object-[center_15%] grayscale-[0.2] contrast-[1.05]"
               />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-void via-transparent to-transparent" />
