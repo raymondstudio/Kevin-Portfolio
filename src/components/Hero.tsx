@@ -19,7 +19,7 @@ export default function Hero() {
         <div className="relative flex flex-1 flex-col justify-between pt-10 md:pt-0">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute left-[-0.08em] top-[7vh] z-0 select-none font-technical text-[clamp(4.1rem,14.3vw,14.5rem)] font-bold uppercase leading-[0.78] tracking-[-0.095em] text-charcoal/80 animate-fade-up"
+            className="pointer-events-none absolute left-[-0.08em] top-[7vh] z-0 select-none font-technical text-[clamp(3.35rem,14.3vw,14.5rem)] font-bold uppercase leading-[0.78] tracking-[-0.095em] text-charcoal/80 animate-fade-up"
           >
             <span className="block">Automation</span>
             <span className="block pl-[0.42em] text-bone/[0.13]">Engineer</span>
@@ -30,7 +30,6 @@ export default function Hero() {
               alt="Adongo Kelvin, Systems and Automation Engineer, standing in a gallery of West African artifacts"
               src="/assets/adongo-kelvin.png"
               loading="eager"
-              fetchPriority="high"
               className="h-full w-full object-cover object-[63%_18%] grayscale-[0.1] contrast-[1.05] md:object-[61%_18%]"
             />
             <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/4 bg-void/70" />
