@@ -36,6 +36,16 @@
 .case-stack h2 { margin: 4px 0 0; font-size: 18px; font-weight: 500; letter-spacing: -.025em; }
 .case-stack ul { display: flex; flex-wrap: wrap; gap: 12px 28px; list-style: none; margin: 0; padding: 0; }
 .case-stack li { padding: 4px 0 10px; border-bottom: 1px solid var(--line); font-size: 14px; }
+.case-gallery { padding: 72px 0 90px; border-top: 1px solid var(--line); }
+.case-gallery-heading { display: grid; grid-template-columns: 1fr 2fr; gap: 60px; margin-bottom: 38px; }
+.case-gallery-heading h2 { margin: 0; font-size: 18px; font-weight: 500; letter-spacing: -.025em; }
+.case-gallery-heading p { max-width: 660px; margin: 0; color: var(--muted); font-size: 15px; line-height: 1.7; }
+.case-gallery-grid { display: grid; gap: 28px; }
+.case-gallery-item { margin: 0; }
+.case-gallery-item img, .case-gallery-item video { display: block; width: 100%; height: auto; max-height: 780px; object-fit: contain; background: var(--surface); border: 1px solid var(--line); }
+.case-gallery-item figcaption { display: grid; grid-template-columns: 1fr 2fr; gap: 60px; padding-top: 18px; }
+.case-gallery-item figcaption span { font-size: 13px; font-weight: 500; }
+.case-gallery-item figcaption p { max-width: 660px; margin: 0; color: var(--muted); font-size: 12px; line-height: 1.65; }
 .case-project-nav { border-top: 1px solid var(--line); }
 .case-next-project { display: grid; grid-template-columns: 1fr auto; column-gap: 60px; align-items: center; padding: 60px 0; color: var(--text); text-decoration: none; }
 .case-next-caption { grid-column: 1 / -1; margin-bottom: 26px; font-size: 13px; color: var(--muted); }
@@ -75,6 +85,12 @@
   .case-stack h2 { font-size: 16px; }
   .case-stack ul { gap: 10px 20px; }
   .case-stack li { font-size: 12px; }
+  .case-gallery { padding: 48px 0 56px; }
+  .case-gallery-heading, .case-gallery-item figcaption { grid-template-columns: 1fr; gap: 12px; }
+  .case-gallery-heading { margin-bottom: 26px; }
+  .case-gallery-heading h2 { font-size: 16px; }
+  .case-gallery-heading p { font-size: 14px; }
+  .case-gallery-item figcaption { padding-top: 14px; }
   .case-next-project { padding: 36px 0; column-gap: 16px; }
   .case-next-project > svg { width: 42px; height: 42px; }
   .case-next-caption { margin-bottom: 22px; }

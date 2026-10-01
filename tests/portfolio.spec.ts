@@ -28,7 +28,7 @@ test("navigation, all case studies, and returning to work retain valid routes", 
     await page.goto(path);
     await expect(page.locator(".case-hero h1")).toBeVisible();
     await expect(page.getByRole("heading", { name: "What changed." })).toBeVisible();
-    expect(await page.locator(".case-page img").count()).toBe(0);
+    await expect(page.locator(".case-gallery img").first()).toBeVisible();
     await expect(page.locator(".case-next-project")).toHaveAttribute("href", /^\/projects\//);
   }
   await page.locator(".case-breadcrumb").getByRole("link", { name: "Selected work" }).click();

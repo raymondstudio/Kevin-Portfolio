@@ -57,6 +57,35 @@ export default function ProjectDetail() {
             <h2 id="case-stack-title">Tools behind the work</h2>
             <ul>{project.stack.map((item) => <li key={item}>{item}</li>)}</ul>
           </section>
+          <section className="case-gallery" aria-labelledby="case-gallery-title">
+            <div className="case-gallery-heading">
+              <h2 id="case-gallery-title">Project gallery</h2>
+              <p>{project.gallery.intro}</p>
+            </div>
+            <div className="case-gallery-grid">
+              {project.gallery.media.map((item) => (
+                <figure className="case-gallery-item" key={item.src}>
+                  {item.type === "image" ? (
+                    <img
+                      src={item.src}
+                      alt={item.alt}
+                      width={item.width}
+                      height={item.height}
+                      loading="lazy"
+                    />
+                  ) : (
+                    <video controls preload="metadata" poster={item.poster} aria-label={item.alt}>
+                      <source src={item.src} />
+                    </video>
+                  )}
+                  <figcaption>
+                    <span>{item.title}</span>
+                    <p>{item.caption}</p>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
         </div>
         <nav className="case-project-nav" aria-label="Browse case studies">
           <Link className="case-next-project" to={`/projects/${next.slug}`}>
